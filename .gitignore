@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/
+data/calib_*.json
+data/tennislens.db
+outputs/
+*.mp4
+*.webm
+*.wav
+*.m4a
+*.npz
+yolov8*.pt
