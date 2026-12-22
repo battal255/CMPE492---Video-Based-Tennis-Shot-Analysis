@@ -1,0 +1,163 @@
+ tennisabstract.com
+  Latest blog post: Tennis 128: Two Slams Are Not Enough
+Players
+Rankings
+Leaderboards
+Blog
+Tournaments
+Charting Project
+Player search
+ 	 	 
+ 	 
+2024 Barcelona F: Casper Ruud vs Stefanos Tsitsipas
+Casper Ruud d. Stefanos Tsitsipas 7-5 6-3
+Use the links below to see dozens of tables displaying detailed data on every aspect of this match. For further context, tour and player averages are visible for most cells when you move your cursor over them. These figures are based on other charted matches, including 7283 ATP matches, 1980 ATP matches on clay, 150 Casper Ruud matches (80 on clay), and 190 Stefanos Tsitsipas matches (50 on clay). The more charted matches in the database, the more valuable this project becomes. Please try charting a match yourself.
+
+Stats Overview | Serve Statistics Overview | Serve Influence
+Key point outcomes | Point outcomes by rally length | Point-by-point description
+Casper Ruud: Serve Breakdown | Return Breakdown | Net Points | Shot Types | Shot Direction
+Stefanos Tsitsipas: Serve Breakdown | Return Breakdown | Net Points | Shot Types | Shot Direction
+ 
+Server	Sets 	Games 	Points 	
+Casper Ruud  	0‑0	0‑0	0‑0	1st serve down the T, fault (long). 2nd serve down the T, fault (wide), double fault.
+Casper Ruud  	0‑0	0‑0	0‑15	1st serve wide; backhand return down the middle (very deep); forehand inside-out; forehand down the middle; forehand down the middle; forehand inside-out; forehand inside-out; backhand crosscourt; forehand inside-out (net cord); backhand crosscourt; forehand inside-out; backhand crosscourt; forehand inside-in, winner. (13-shot rally)
+Casper Ruud  	0‑0	0‑0	15‑15	1st serve down the T; backhand slice return down the middle (very deep); forehand crosscourt; forehand down the line; backhand crosscourt (long), unforced error. (4-shot rally)
+Casper Ruud  	0‑0	0‑0	15‑30	1st serve wide; backhand return down the middle (deep); forehand crosscourt (net), unforced error.
+Casper Ruud  	0‑0	0‑0	15‑40	1st serve down the T; backhand slice return down the middle (deep); forehand crosscourt; forehand down the middle; forehand down the middle; backhand down the middle; forehand down the middle; backhand inside-out (net), unforced error. (7-shot rally)
+Casper Ruud  	0‑0	0‑0	30‑40	1st serve wide; backhand return crosscourt (deep); forehand inside-out; backhand slice down the middle; forehand at net inside-out (net), unforced error. (4-shot rally)
+ 				
+Stefanos Tsitsipas  	0‑0	1‑0	0‑0	1st serve down the T, fault (long). 2nd serve down the T; backhand return crosscourt (deep); backhand crosscourt; backhand crosscourt; backhand drop shot down the line; forehand chip/slice crosscourt; forehand volley down the line; backhand slice at net crosscourt; backhand volley down the line, winner. (9-shot rally)
+Stefanos Tsitsipas  	0‑0	1‑0	15‑0	1st serve wide, fault (net). 2nd serve wide; backhand return crosscourt (shallow); forehand inside-in (wide), unforced error.
+Stefanos Tsitsipas  	0‑0	1‑0	15‑15	1st serve wide, fault (wide and long). 2nd serve to body; forehand return down the line (very deep); backhand down the middle (long), unforced error.
+Stefanos Tsitsipas  	0‑0	1‑0	15‑30	1st serve wide; backhand slice return down the line (shallow); forehand at net down the line, winner.
+Stefanos Tsitsipas  	0‑0	1‑0	30‑30	1st serve down the T; backhand return crosscourt (deep); forehand inside-out; backhand slice down the line, forced error.
+Stefanos Tsitsipas  	0‑0	1‑0	40‑30	1st serve wide, fault (wide and long). 2nd serve wide; backhand return down the line (very deep); forehand lob down the line, forced error.
+Stefanos Tsitsipas  	0‑0	1‑0	40‑40	1st serve wide, fault (net). 2nd serve down the T; forehand return down the middle (very deep); forehand crosscourt; forehand crosscourt (long), unforced error.
+Stefanos Tsitsipas  	0‑0	1‑0	AD‑40	1st serve wide; backhand return down the middle, forced error.
+ 				
+Casper Ruud  	0‑0	0‑2	0‑0	1st serve down the T; backhand return down the middle (very deep); forehand inside-out; backhand down the middle; forehand inside-out; backhand crosscourt; forehand inside-out; backhand crosscourt; backhand crosscourt; backhand down the line (wide), unforced error. (9-shot rally)
+Casper Ruud  	0‑0	0‑2	15‑0	1st serve wide; backhand return down the line, forced error.
+Casper Ruud  	0‑0	0‑2	30‑0	1st serve wide; forehand return down the line, forced error.
+Casper Ruud  	0‑0	0‑2	40‑0	1st serve wide; backhand return crosscourt (deep); forehand inside-out; backhand down the line (long), unforced error.
+ 				
+Stefanos Tsitsipas  	0‑0	2‑1	0‑0	1st serve down the T, fault (wide). 2nd serve down the T; backhand return crosscourt, forced error.
+Stefanos Tsitsipas  	0‑0	2‑1	15‑0	1st serve wide, fault (net). 2nd serve wide; backhand return crosscourt (shallow); forehand inside-out; backhand crosscourt; backhand drop shot approach shot crosscourt; backhand slice crosscourt; backhand volley down the line, winner. (7-shot rally)
+Stefanos Tsitsipas  	0‑0	2‑1	30‑0	1st serve wide; forehand return down the middle (very deep); backhand crosscourt; forehand inside-in, winner. (4-shot rally)
+Stefanos Tsitsipas  	0‑0	2‑1	30‑15	1st serve wide; backhand slice return down the line (shallow); forehand at net crosscourt, winner.
+Stefanos Tsitsipas  	0‑0	2‑1	40‑15	1st serve down the T; backhand return crosscourt, forced error.
+ 				
+Casper Ruud  	0‑0	1‑3	0‑0	1st serve wide, ace.
+Casper Ruud  	0‑0	1‑3	15‑0	1st serve wide; backhand return down the middle (deep); forehand crosscourt; forehand down the line; forehand inside-out; backhand crosscourt; backhand crosscourt; backhand drop shot crosscourt; backhand slice down the line; forehand lob at net down the line; backhand overhead down the middle, forced error. (10-shot rally)
+Casper Ruud  	0‑0	1‑3	15‑15	1st serve down the T; backhand return down the middle (shallow); forehand at net inside-out; backhand crosscourt; forehand volley inside-in, winner. (5-shot rally)
+Casper Ruud  	0‑0	1‑3	30‑15	1st serve down the T; forehand return crosscourt, forced error.
+Casper Ruud  	0‑0	1‑3	40‑15	1st serve wide; forehand return down the middle (deep); forehand inside-out; backhand slice crosscourt; forehand inside-out; backhand down the middle, forced error. (5-shot rally)
+ 				
+Stefanos Tsitsipas  	0‑0	3‑2	0‑0	1st serve wide, fault (net). 2nd serve down the T, fault (net), double fault.
+Stefanos Tsitsipas  	0‑0	3‑2	0‑15	1st serve wide; backhand return crosscourt (deep); forehand inside-out; backhand lob down the middle; smash down the middle, forced error. (4-shot rally)
+Stefanos Tsitsipas  	0‑0	3‑2	0‑30	1st serve down the T; backhand return down the middle, forced error.
+Stefanos Tsitsipas  	0‑0	3‑2	15‑30	1st serve wide; backhand return crosscourt (very deep); forehand inside-out; backhand slice down the line; forehand chip/slice down the middle; forehand crosscourt; forehand lob crosscourt; smash down the line, winner. (8-shot rally)
+Stefanos Tsitsipas  	0‑0	3‑2	15‑40	1st serve wide, fault (net). 2nd serve wide; forehand return down the middle (very deep); backhand crosscourt; backhand crosscourt; backhand crosscourt; backhand down the middle; forehand crosscourt; forehand chip/slice down the line, forced error. (7-shot rally)
+Stefanos Tsitsipas  	0‑0	3‑2	30‑40	1st serve down the T; forehand chip/slice return down the middle (shallow); forehand at net inside-out; backhand crosscourt; backhand volley, forced error. (4-shot rally)
+ 				
+Casper Ruud  	0‑0	3‑3	0‑0	1st serve down the T, fault (long). 2nd serve down the T; backhand return down the middle (shallow); forehand inside-out; backhand down the line; forehand down the line; backhand down the middle; forehand inside-out; backhand crosscourt; forehand inside-in; forehand down the line, forced error. (9-shot rally)
+Casper Ruud  	0‑0	3‑3	15‑0	1st serve down the T; forehand return down the middle (shallow); forehand inside-out; backhand crosscourt; backhand crosscourt; backhand down the line; forehand crosscourt; forehand down the line; backhand slice crosscourt; backhand slice at net down the line; forehand crosscourt, forced error. (10-shot rally)
+Casper Ruud  	0‑0	3‑3	15‑15	1st serve down the T, fault (wide). 2nd serve wide, fault (net), double fault.
+Casper Ruud  	0‑0	3‑3	15‑30	1st serve wide; backhand return crosscourt (shallow); backhand down the line; forehand lob down the middle; forehand swinging volley down the middle; backhand lob down the middle; smash crosscourt, winner. (7-shot rally)
+Casper Ruud  	0‑0	3‑3	30‑30	1st serve down the T; backhand return, forced error.
+Casper Ruud  	0‑0	3‑3	40‑30	1st serve wide; backhand return down the middle (shallow); forehand approach shot crosscourt; forehand down the middle, forced error.
+ 				
+Stefanos Tsitsipas  	0‑0	3‑4	0‑0	1st serve down the T; backhand return down the middle (deep); forehand inside-out; backhand crosscourt; forehand inside-out (net), unforced error. (4-shot rally)
+Stefanos Tsitsipas  	0‑0	3‑4	0‑15	1st serve wide, fault (wide). 2nd serve to body; backhand return crosscourt (shallow); backhand crosscourt; backhand down the middle; forehand down the middle; forehand crosscourt; forehand down the line; backhand crosscourt; backhand down the middle; forehand inside-out; backhand crosscourt; forehand inside-out (wide), unforced error. (11-shot rally)
+Stefanos Tsitsipas  	0‑0	3‑4	15‑15	1st serve wide; forehand return down the middle (deep); forehand crosscourt; forehand lob down the middle; smash crosscourt, winner. (5-shot rally)
+Stefanos Tsitsipas  	0‑0	3‑4	30‑15	1st serve wide; backhand slice return down the middle (very deep); forehand crosscourt; forehand crosscourt; forehand down the line; backhand crosscourt (wide), unforced error. (5-shot rally)
+Stefanos Tsitsipas  	0‑0	3‑4	40‑15	1st serve wide, fault (net). 2nd serve to body; forehand return down the middle (very deep); forehand inside-out; backhand crosscourt; forehand inside-out; backhand crosscourt; backhand drop shot down the line; forehand chip/slice crosscourt, forced error. (7-shot rally)
+ 				
+Casper Ruud  	0‑0	4‑4	0‑0	1st serve down the T; forehand return crosscourt (deep); forehand down the middle; forehand inside-out; backhand slice crosscourt; forehand inside-out; backhand lob down the middle; smash crosscourt, winner. (8-shot rally)
+Casper Ruud  	0‑0	4‑4	0‑15	1st serve wide, fault (long). 2nd serve wide; backhand return crosscourt, forced error.
+Casper Ruud  	0‑0	4‑4	15‑15	1st serve down the T; backhand return down the middle (very deep); forehand crosscourt; forehand down the line; backhand approach shot crosscourt; backhand crosscourt; backhand volley (stop volley) down the line, winner. (7-shot rally)
+Casper Ruud  	0‑0	4‑4	30‑15	1st serve wide; backhand return crosscourt (deep); forehand down the middle; forehand down the middle; forehand crosscourt; forehand crosscourt; forehand down the middle; forehand inside-out; backhand down the middle; forehand inside-out; backhand slice down the middle; forehand swinging volley down the middle, winner. (12-shot rally)
+Casper Ruud  	0‑0	4‑4	30‑30	1st serve wide; forehand chip/slice return crosscourt, forced error.
+Casper Ruud  	0‑0	4‑4	40‑30	1st serve wide; backhand return down the middle (deep); forehand inside-out; backhand slice down the line, forced error.
+ 				
+Stefanos Tsitsipas  	0‑0	4‑5	0‑0	1st serve wide; forehand return down the middle (deep); backhand crosscourt; backhand slice crosscourt; forehand inside-in; forehand down the middle, forced error. (5-shot rally)
+Stefanos Tsitsipas  	0‑0	4‑5	15‑0	1st serve wide; backhand return crosscourt (deep); forehand inside-out; backhand slice crosscourt; forehand inside-out; backhand crosscourt, forced error. (5-shot rally)
+Stefanos Tsitsipas  	0‑0	4‑5	30‑0	1st serve to body, service winner.
+Stefanos Tsitsipas  	0‑0	4‑5	40‑0	1st serve wide; backhand return down the middle, forced error.
+ 				
+Casper Ruud  	0‑0	5‑5	0‑0	1st serve to body; backhand return down the middle, forced error.
+Casper Ruud  	0‑0	5‑5	15‑0	1st serve down the T; forehand return down the middle (deep); forehand down the middle; forehand crosscourt; forehand down the middle; forehand approach shot inside-out; backhand down the middle, forced error. (6-shot rally)
+Casper Ruud  	0‑0	5‑5	15‑15	1st serve wide, fault (long). 2nd serve to body; forehand return down the middle (deep); forehand inside-out (wide), unforced error.
+Casper Ruud  	0‑0	5‑5	15‑30	1st serve wide, fault (wide and long). 2nd serve wide; backhand return crosscourt (deep); forehand inside-out; backhand slice down the line; forehand at net down the line, winner. (5-shot rally)
+Casper Ruud  	0‑0	5‑5	30‑30	1st serve wide; forehand return down the middle (very deep); backhand crosscourt; forehand inside-out; backhand crosscourt; forehand inside-out; backhand crosscourt; backhand crosscourt; forehand inside-in; forehand chip/slice crosscourt; forehand crosscourt, winner. (11-shot rally)
+Casper Ruud  	0‑0	5‑5	40‑30	1st serve wide, fault (net). 2nd serve wide; forehand return inside-out (shallow); forehand inside-in; forehand down the middle; forehand inside-out; backhand down the line; forehand down the middle; backhand down the middle; backhand down the middle; forehand crosscourt; forehand down the line; backhand crosscourt; backhand down the line, winner. (13-shot rally)
+ 				
+Stefanos Tsitsipas  	0‑0	5‑6	0‑0	1st serve down the T, fault (long). 2nd serve down the T; forehand return down the middle (very deep); forehand inside-out; forehand inside-out; backhand down the middle (long), unforced error. (4-shot rally)
+Stefanos Tsitsipas  	0‑0	5‑6	0‑15	1st serve wide, fault (long). 2nd serve wide; forehand return inside-out (very deep); forehand inside-in; forehand crosscourt; forehand down the line; backhand slice crosscourt; forehand approach shot inside-in; forehand crosscourt; forehand volley (stop volley) down the line, winner. (9-shot rally)
+Stefanos Tsitsipas  	0‑0	5‑6	15‑15	1st serve wide; forehand return down the middle (very deep); forehand approach shot down the middle; backhand inside-out, winner. (4-shot rally)
+Stefanos Tsitsipas  	0‑0	5‑6	15‑30	1st serve wide, fault (net). 2nd serve wide; backhand return down the line (deep); forehand volley down the middle; forehand at net inside-out, winner. (4-shot rally)
+Stefanos Tsitsipas  	0‑0	5‑6	15‑40	1st serve down the T, fault (wide). 2nd serve down the T; forehand return down the middle (shallow); forehand crosscourt; forehand down the middle; forehand approach shot inside-out; backhand slice down the line; forehand volley down the line, forced error. (6-shot rally)
+ 				
+Casper Ruud  	1‑0	0‑0	0‑0	1st serve to body; forehand return down the middle, forced error.
+Casper Ruud  	1‑0	0‑0	15‑0	1st serve wide; backhand return crosscourt, forced error.
+Casper Ruud  	1‑0	0‑0	30‑0	1st serve wide, fault (wide). 2nd serve down the T; backhand return crosscourt (deep); backhand crosscourt; backhand crosscourt; backhand crosscourt; backhand down the line (long), unforced error. (5-shot rally)
+Casper Ruud  	1‑0	0‑0	40‑0	1st serve wide; backhand return down the middle (deep) (net cord); forehand swinging volley crosscourt, winner.
+ 				
+Stefanos Tsitsipas  	0‑1	0‑1	0‑0	1st serve down the T; backhand return inside-out (deep); forehand down the line; backhand down the middle; forehand crosscourt; forehand down the middle; forehand inside-out (net), unforced error. (6-shot rally)
+Stefanos Tsitsipas  	0‑1	0‑1	0‑15	1st serve wide; backhand return down the middle (deep); forehand drop shot down the middle; backhand slice inside-out; forehand volley down the line; backhand slice at net down the middle; backhand slice at net inside-out; forehand lob down the middle; smash down the middle, winner. (9-shot rally)
+Stefanos Tsitsipas  	0‑1	0‑1	15‑15	1st serve down the T, fault (long). 2nd serve wide; forehand return crosscourt (deep); forehand down the line; backhand crosscourt; forehand inside-out; backhand crosscourt; backhand crosscourt; forehand inside-in; forehand crosscourt; forehand down the middle; backhand down the middle; forehand crosscourt; forehand crosscourt; forehand down the middle; backhand down the middle; backhand slice crosscourt; forehand approach shot inside-in; forehand down the middle; backhand volley crosscourt; backhand lob down the middle; smash crosscourt, winner. (21-shot rally)
+Stefanos Tsitsipas  	0‑1	0‑1	30‑15	1st serve down the T; forehand return down the middle (deep); forehand crosscourt, winner.
+Stefanos Tsitsipas  	0‑1	0‑1	40‑15	1st serve wide, fault (net). 2nd serve wide, fault (wide), double fault.
+Stefanos Tsitsipas  	0‑1	0‑1	40‑30	1st serve wide, fault (net). 2nd serve wide, fault (net), double fault.
+Stefanos Tsitsipas  	0‑1	0‑1	40‑40	1st serve down the T, fault (net). 2nd serve to body; forehand return down the middle (very deep); backhand down the middle; forehand inside-out; backhand slice crosscourt; forehand approach shot inside-out; backhand crosscourt, winner. (7-shot rally)
+Stefanos Tsitsipas  	0‑1	0‑1	AD‑40	1st serve down the T, ace.
+ 				
+Casper Ruud  	1‑0	1‑1	0‑0	1st serve wide; forehand return down the middle (shallow); forehand approach shot inside-out; backhand slice crosscourt; forehand volley inside-in, winner. (5-shot rally)
+Casper Ruud  	1‑0	1‑1	15‑0	1st serve wide; backhand return down the line, forced error.
+Casper Ruud  	1‑0	1‑1	30‑0	1st serve wide; forehand return down the line, forced error.
+Casper Ruud  	1‑0	1‑1	40‑0	1st serve down the T; forehand return down the middle (very deep); forehand inside-out; backhand crosscourt; backhand down the middle; forehand crosscourt; forehand down the middle; backhand down the middle; forehand chip/slice inside-out, forced error. (8-shot rally)
+Casper Ruud  	1‑0	1‑1	40‑15	1st serve down the T; backhand return inside-out, forced error.
+ 				
+Stefanos Tsitsipas  	0‑1	1‑2	0‑0	1st serve wide, fault (net). 2nd serve to body; backhand return inside-in (deep); backhand crosscourt; backhand down the line; forehand crosscourt; forehand crosscourt; forehand chip/slice, forced error. (6-shot rally)
+Stefanos Tsitsipas  	0‑1	1‑2	0‑15	1st serve wide; backhand return down the middle (very deep); forehand inside-out; forehand inside-in, winner. (4-shot rally)
+Stefanos Tsitsipas  	0‑1	1‑2	0‑30	1st serve wide, fault (net). 2nd serve down the T; forehand return down the middle (deep); forehand crosscourt (net), unforced error.
+Stefanos Tsitsipas  	0‑1	1‑2	0‑40	1st serve down the T; forehand chip/slice return inside-out (deep); forehand inside-out (net), unforced error.
+ 				
+Casper Ruud  	1‑0	3‑1	0‑0	1st serve down the T; backhand return down the middle (deep); forehand inside-out; backhand down the middle; forehand inside-out; backhand crosscourt; forehand inside-out; backhand down the line; forehand crosscourt; forehand down the line; backhand crosscourt; backhand crosscourt; backhand crosscourt; backhand crosscourt; backhand crosscourt (long), unforced error. (14-shot rally)
+Casper Ruud  	1‑0	3‑1	0‑15	1st serve wide; backhand return down the middle, forced error.
+Casper Ruud  	1‑0	3‑1	15‑15	1st serve wide, fault (long). 2nd serve down the T; forehand return inside-out (very deep); backhand down the line (net), unforced error.
+Casper Ruud  	1‑0	3‑1	15‑30	1st serve wide; backhand return down the middle (very deep); forehand inside-out; backhand down the middle; forehand inside-out; backhand crosscourt (net), unforced error. (5-shot rally)
+Casper Ruud  	1‑0	3‑1	30‑30	1st serve wide; forehand return down the middle (deep); forehand inside-out; backhand down the middle; forehand approach shot crosscourt; forehand chip/slice down the middle; backhand half-volley down the middle, winner. (7-shot rally)
+Casper Ruud  	1‑0	3‑1	40‑30	1st serve wide; backhand return down the middle (deep); forehand inside-out; backhand down the middle; forehand inside-out; backhand crosscourt; backhand crosscourt; backhand crosscourt; backhand down the line, winner. (9-shot rally)
+ 				
+Stefanos Tsitsipas  	0‑1	1‑4	0‑0	1st serve down the T; backhand return down the middle (shallow); forehand inside-out; backhand slice, forced error.
+Stefanos Tsitsipas  	0‑1	1‑4	15‑0	1st serve down the T, fault (net). 2nd serve wide; backhand return down the middle (deep); forehand crosscourt; forehand drop shot down the line (net), unforced error.
+Stefanos Tsitsipas  	0‑1	1‑4	30‑0	1st serve wide, fault (long). 2nd serve down the T; backhand return down the middle (very deep); forehand inside-out (wide and long), unforced error.
+Stefanos Tsitsipas  	0‑1	1‑4	30‑15	1st serve wide; backhand return crosscourt (deep); forehand approach shot inside-in; forehand crosscourt; forehand volley, forced error. (4-shot rally)
+Stefanos Tsitsipas  	0‑1	1‑4	30‑30	1st serve down the T; backhand return crosscourt (deep); backhand crosscourt; backhand down the line; forehand down the middle; forehand crosscourt; forehand crosscourt; forehand crosscourt; forehand down the middle; backhand down the middle; forehand crosscourt; forehand down the middle; backhand drop shot inside-out (net), unforced error. (12-shot rally)
+Stefanos Tsitsipas  	0‑1	1‑4	30‑40	1st serve wide; backhand slice return down the middle (shallow); forehand at net crosscourt; forehand, forced error.
+Stefanos Tsitsipas  	0‑1	1‑4	40‑40	1st serve wide; forehand return down the middle (deep); forehand inside-out (wide and long), unforced error.
+Stefanos Tsitsipas  	0‑1	1‑4	40‑AD	1st serve wide; backhand return down the middle (very deep); forehand down the middle; forehand inside-out (net), unforced error.
+Stefanos Tsitsipas  	0‑1	1‑4	40‑40	1st serve down the T, ace.
+Stefanos Tsitsipas  	0‑1	1‑4	AD‑40	1st serve wide, fault (net). 2nd serve down the T; forehand return down the middle (very deep); forehand inside-out; backhand down the middle; forehand inside-out; backhand crosscourt; backhand drop shot down the middle; backhand slice crosscourt, forced error. (7-shot rally)
+ 				
+Casper Ruud  	1‑0	4‑2	0‑0	1st serve down the T; backhand return inside-out (deep); forehand down the line; backhand slice down the middle; forehand crosscourt; forehand lob down the line; smash inside-out, winner. (7-shot rally)
+Casper Ruud  	1‑0	4‑2	15‑0	1st serve wide; backhand return down the middle (very deep); forehand crosscourt; forehand chip/slice down the middle, forced error.
+Casper Ruud  	1‑0	4‑2	30‑0	1st serve down the T, ace.
+Casper Ruud  	1‑0	4‑2	40‑0	1st serve down the T; forehand return crosscourt (deep); forehand down the line; backhand slice crosscourt; forehand inside-out; backhand crosscourt (wide), unforced error. (5-shot rally)
+ 				
+Stefanos Tsitsipas  	0‑1	2‑5	0‑0	1st serve down the T, fault (wide). 2nd serve wide, fault (net), double fault.
+Stefanos Tsitsipas  	0‑1	2‑5	0‑15	1st serve down the T, fault (net). 2nd serve to body; forehand return inside-out (very deep); backhand crosscourt; forehand inside-out (long), unforced error.
+Stefanos Tsitsipas  	0‑1	2‑5	15‑15	1st serve down the T; backhand return down the middle (very deep); forehand down the middle (long), unforced error.
+Stefanos Tsitsipas  	0‑1	2‑5	15‑30	1st serve down the T, ace.
+Stefanos Tsitsipas  	0‑1	2‑5	30‑30	1st serve wide; forehand return down the middle (very deep); forehand down the middle; backhand crosscourt; forehand inside-out; backhand crosscourt; backhand crosscourt; backhand crosscourt; backhand down the middle; forehand crosscourt; forehand chip/slice down the middle; forehand at net inside-out (wide), unforced error. (11-shot rally)
+Stefanos Tsitsipas  	0‑1	2‑5	40‑30	1st serve wide; backhand return crosscourt (shallow); forehand inside-out; backhand slice down the line; forehand at net down the line, winner. (5-shot rally)
+ 				
+Casper Ruud  	1‑0	5‑3	0‑0	1st serve wide, fault (wide). 2nd serve down the T; forehand return inside-out (deep); backhand crosscourt; forehand inside-out (wide), unforced error.
+Casper Ruud  	1‑0	5‑3	15‑0	1st serve wide; backhand return down the middle (deep); forehand crosscourt; forehand down the line, forced error.
+Casper Ruud  	1‑0	5‑3	30‑0	1st serve down the T; backhand return down the middle (shallow); forehand crosscourt; forehand down the middle; forehand inside-out; backhand crosscourt; backhand down the middle; forehand crosscourt; forehand crosscourt; forehand crosscourt (wide), unforced error. (9-shot rally)
+Casper Ruud  	1‑0	5‑3	40‑0	1st serve wide, fault (wide). 2nd serve wide; backhand return crosscourt (very deep); backhand down the middle; forehand crosscourt; forehand crosscourt; forehand down the middle; backhand down the middle; forehand inside-out; backhand slice down the middle; forehand inside-out (long), unforced error. (9-shot rally)
+
+ 
+This match was charted by jeffsackmann.
+Find out how to chart matches yourself | Main Menu
+

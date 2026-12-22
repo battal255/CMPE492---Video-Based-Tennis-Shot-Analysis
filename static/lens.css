@@ -1,0 +1,37 @@
+body header div{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+body header a{margin:0}header b{margin-right:auto}body main{width:min(1180px,95%)}
+body .card{overflow:auto}body h2{margin:0 0 8px;letter-spacing:-.6px}
+body .metrics{grid-template-columns:repeat(auto-fit,minmax(115px,1fr))}
+body .btn,body button{transition:background .15s}
+body .btn:hover,body button:hover{background:#265e4c}
+body button:disabled{opacity:.45;cursor:default}
+#review{margin:18px 0}
+.profiles,.replay,.filters,.stat{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.player,.advice{padding:17px 20px;border-radius:14px;background:#f2f6f3;overflow-wrap:anywhere}
+.p0{border-left:5px solid #76992f}.p1{border-left:5px solid #358bc4}
+.apart{display:flex;align-items:center;justify-content:space-between;gap:7px;flex-wrap:wrap}
+.player strong{font-size:19px}.stat{grid-template-columns:repeat(3,1fr);gap:3px;font-size:13px;color:#496359;margin:13px 0 7px}
+.stat b{display:block;font-size:26px;line-height:1.25;color:#123c32}
+.mix{display:flex;height:6px;border-radius:4px;overflow:hidden;margin-bottom:9px;background:#d9e5dd}
+.mix .serve{background:#264653}.mix .forehand{background:#2a9d8f}.mix .backhand{background:#e76f51}
+.hint,#review small{font-size:13px;color:#546b62}.replay{grid-template-columns:minmax(0,1.85fr) minmax(315px,1fr);align-items:start}
+.stage{position:relative;background:#102923;border-radius:12px;overflow:hidden}
+#film{display:block;width:100%;aspect-ratio:16/9;object-fit:contain}
+#overlay{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#review .box-toggle{display:flex;align-items:center;gap:6px;margin:0;font-size:14px}
+#review input[type=checkbox]{width:16px;height:16px;margin:0;accent-color:#12553e}
+#review button{font-size:13px;padding:8px 10px}
+#review .controls{margin:10px 0}#now{font-size:14px;font-weight:600}
+.playlist{border:1px solid #dfe8e2;border-radius:12px;padding:12px}
+.filters{gap:7px}.filters select{width:100%;min-width:0;font-size:14px;padding:8px;border:1px solid #dae6de;border-radius:8px;background:#fff}
+#review #reset{background:transparent;color:#245948;text-decoration:underline}
+#queue{height:clamp(230px,23vw,345px);overflow:auto}
+#queue button{display:grid;grid-template-columns:58px minmax(0,1fr) auto;align-items:center;text-align:left;gap:6px;background:white;color:#173c32;width:100%;border-radius:6px;border-bottom:1px solid #edf2ed}
+#queue button:hover{background:#eef6f0}#queue button.active{background:#163f35;color:white}#queue button.active small{color:#e5ede7}
+#queue span{display:block;overflow-wrap:anywhere}#queue time{font-variant-numeric:tabular-nums}#queue .flag{background:#ffdfa3;border-radius:5px;padding:3px;color:#733e00}
+#changes{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0;font-size:14px}#changes button{background:#e3efe8;color:#193e33}
+.advice ul{padding-left:18px;margin-bottom:0}.advice li{margin-top:8px}
+@media(max-width:830px){.profiles,.replay,body .grid{grid-template-columns:1fr}body .card{padding:12px}.player,.advice{padding:12px}body header div{gap:10px;font-size:13px}body header b{font-size:18px}.controls output{order:-1;width:100%}}
+.filter-panel{background:#edf4e9;border-radius:12px;padding:14px 16px;margin:16px 0}
+.filter-panel p{font-size:14px;margin:8px 0 0}.filter-panel a{margin-left:12px}
+.filter-panel details{margin-top:10px;overflow:auto}.filter-panel summary{cursor:pointer}

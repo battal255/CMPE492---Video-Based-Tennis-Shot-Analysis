@@ -1,0 +1,627 @@
+point,server,seg,shot,player,type,outcome,fault
+1,Coco Gauff,1,1,Coco Gauff,serve,ace,0
+2,Coco Gauff,1,1,Coco Gauff,serve,,0
+2,Coco Gauff,1,2,Zeynep Sonmez,forehand,forced error,0
+3,Coco Gauff,1,1,Coco Gauff,serve,ace,0
+4,Coco Gauff,1,1,Coco Gauff,serve,fault,1
+4,Coco Gauff,2,1,Coco Gauff,serve,,0
+4,Coco Gauff,2,2,Zeynep Sonmez,forehand,,0
+4,Coco Gauff,2,3,Coco Gauff,backhand,,0
+4,Coco Gauff,2,4,Zeynep Sonmez,forehand,forced error,0
+5,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,fault,1
+5,Zeynep Sonmez,2,1,Zeynep Sonmez,serve,,0
+5,Zeynep Sonmez,2,2,Coco Gauff,backhand,,0
+5,Zeynep Sonmez,2,3,Zeynep Sonmez,forehand,,0
+5,Zeynep Sonmez,2,4,Coco Gauff,backhand,unforced error,0
+6,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,,0
+6,Zeynep Sonmez,1,2,Coco Gauff,forehand,,0
+6,Zeynep Sonmez,1,3,Zeynep Sonmez,forehand,winner,0
+7,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,,0
+7,Zeynep Sonmez,1,2,Coco Gauff,forehand,,0
+7,Zeynep Sonmez,1,3,Zeynep Sonmez,forehand,,0
+7,Zeynep Sonmez,1,4,Coco Gauff,forehand,,0
+7,Zeynep Sonmez,1,5,Zeynep Sonmez,backhand,,0
+7,Zeynep Sonmez,1,6,Coco Gauff,backhand,,0
+7,Zeynep Sonmez,1,7,Zeynep Sonmez,backhand,unforced error,0
+8,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,fault,1
+8,Zeynep Sonmez,2,1,Zeynep Sonmez,serve,,0
+8,Zeynep Sonmez,2,2,Coco Gauff,backhand,,0
+8,Zeynep Sonmez,2,3,Zeynep Sonmez,backhand,,0
+8,Zeynep Sonmez,2,4,Coco Gauff,backhand,,0
+8,Zeynep Sonmez,2,5,Zeynep Sonmez,forehand,,0
+8,Zeynep Sonmez,2,6,Coco Gauff,backhand,,0
+8,Zeynep Sonmez,2,7,Zeynep Sonmez,backhand,,0
+8,Zeynep Sonmez,2,8,Coco Gauff,backhand,,0
+8,Zeynep Sonmez,2,9,Zeynep Sonmez,forehand,,0
+8,Zeynep Sonmez,2,10,Coco Gauff,backhand,,0
+8,Zeynep Sonmez,2,11,Zeynep Sonmez,backhand,,0
+8,Zeynep Sonmez,2,12,Coco Gauff,forehand,forced error,0
+9,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,fault,1
+9,Zeynep Sonmez,2,1,Zeynep Sonmez,serve,,0
+9,Zeynep Sonmez,2,2,Coco Gauff,forehand,unforced error,0
+10,Coco Gauff,1,1,Coco Gauff,serve,ace,0
+11,Coco Gauff,1,1,Coco Gauff,serve,fault,1
+11,Coco Gauff,2,1,Coco Gauff,serve,,0
+11,Coco Gauff,2,2,Zeynep Sonmez,backhand,,0
+11,Coco Gauff,2,3,Coco Gauff,forehand,,0
+11,Coco Gauff,2,4,Zeynep Sonmez,backhand,,0
+11,Coco Gauff,2,5,Coco Gauff,backhand,,0
+11,Coco Gauff,2,6,Zeynep Sonmez,forehand,,0
+11,Coco Gauff,2,7,Coco Gauff,backhand,,0
+11,Coco Gauff,2,8,Zeynep Sonmez,forehand,winner,0
+12,Coco Gauff,1,1,Coco Gauff,serve,,0
+12,Coco Gauff,1,2,Zeynep Sonmez,forehand,,0
+12,Coco Gauff,1,3,Coco Gauff,forehand,,0
+12,Coco Gauff,1,4,Zeynep Sonmez,forehand,unforced error,0
+13,Coco Gauff,1,1,Coco Gauff,serve,fault,1
+13,Coco Gauff,2,1,Coco Gauff,serve,double fault,1
+14,Coco Gauff,1,1,Coco Gauff,serve,fault,1
+14,Coco Gauff,2,1,Coco Gauff,serve,,0
+14,Coco Gauff,2,2,Zeynep Sonmez,backhand,,0
+14,Coco Gauff,2,3,Coco Gauff,forehand,,0
+14,Coco Gauff,2,4,Zeynep Sonmez,backhand,unforced error,0
+15,Coco Gauff,1,1,Coco Gauff,serve,,0
+15,Coco Gauff,1,2,Zeynep Sonmez,forehand,forced error,0
+16,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,,0
+16,Zeynep Sonmez,1,2,Coco Gauff,forehand,forced error,0
+17,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,fault,1
+17,Zeynep Sonmez,2,1,Zeynep Sonmez,serve,,0
+17,Zeynep Sonmez,2,2,Coco Gauff,backhand,,0
+17,Zeynep Sonmez,2,3,Zeynep Sonmez,backhand,unforced error,0
+18,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,,0
+18,Zeynep Sonmez,1,2,Coco Gauff,forehand,,0
+18,Zeynep Sonmez,1,3,Zeynep Sonmez,forehand,,0
+18,Zeynep Sonmez,1,4,Coco Gauff,backhand,,0
+18,Zeynep Sonmez,1,5,Zeynep Sonmez,forehand,winner,0
+19,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,,0
+19,Zeynep Sonmez,1,2,Coco Gauff,forehand,,0
+19,Zeynep Sonmez,1,3,Zeynep Sonmez,forehand,,0
+19,Zeynep Sonmez,1,4,Coco Gauff,forehand,,0
+19,Zeynep Sonmez,1,5,Zeynep Sonmez,backhand,,0
+19,Zeynep Sonmez,1,6,Coco Gauff,backhand,winner,0
+20,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,,0
+20,Zeynep Sonmez,1,2,Coco Gauff,forehand,,0
+20,Zeynep Sonmez,1,3,Zeynep Sonmez,forehand,,0
+20,Zeynep Sonmez,1,4,Coco Gauff,backhand,,0
+20,Zeynep Sonmez,1,5,Zeynep Sonmez,forehand,,0
+20,Zeynep Sonmez,1,6,Coco Gauff,forehand,,0
+20,Zeynep Sonmez,1,7,Zeynep Sonmez,backhand,,0
+20,Zeynep Sonmez,1,8,Coco Gauff,forehand,,0
+20,Zeynep Sonmez,1,9,Zeynep Sonmez,forehand,,0
+20,Zeynep Sonmez,1,10,Coco Gauff,backhand,forced error,0
+21,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,,0
+21,Zeynep Sonmez,1,2,Coco Gauff,backhand,forced error,0
+22,Coco Gauff,1,1,Coco Gauff,serve,,0
+22,Coco Gauff,1,2,Zeynep Sonmez,forehand,forced error,0
+23,Coco Gauff,1,1,Coco Gauff,serve,fault,1
+23,Coco Gauff,2,1,Coco Gauff,serve,,0
+23,Coco Gauff,2,2,Zeynep Sonmez,forehand,,0
+23,Coco Gauff,2,3,Coco Gauff,backhand,,0
+23,Coco Gauff,2,4,Zeynep Sonmez,forehand,,0
+23,Coco Gauff,2,5,Coco Gauff,backhand,,0
+23,Coco Gauff,2,6,Zeynep Sonmez,backhand,forced error,0
+24,Coco Gauff,1,1,Coco Gauff,serve,,0
+24,Coco Gauff,1,2,Zeynep Sonmez,forehand,forced error,0
+25,Coco Gauff,1,1,Coco Gauff,serve,,0
+25,Coco Gauff,1,2,Zeynep Sonmez,backhand,,0
+25,Coco Gauff,1,3,Coco Gauff,forehand,winner,0
+26,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,,0
+26,Zeynep Sonmez,1,2,Coco Gauff,forehand,,0
+26,Zeynep Sonmez,1,3,Zeynep Sonmez,backhand,,0
+26,Zeynep Sonmez,1,4,Coco Gauff,forehand,,0
+26,Zeynep Sonmez,1,5,Zeynep Sonmez,forehand,unforced error,0
+27,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,fault,1
+27,Zeynep Sonmez,2,1,Zeynep Sonmez,serve,,0
+27,Zeynep Sonmez,2,2,Coco Gauff,backhand,,0
+27,Zeynep Sonmez,2,3,Zeynep Sonmez,backhand,,0
+27,Zeynep Sonmez,2,4,Coco Gauff,backhand,,0
+27,Zeynep Sonmez,2,5,Zeynep Sonmez,backhand,unforced error,0
+28,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,,0
+28,Zeynep Sonmez,1,2,Coco Gauff,forehand,,0
+28,Zeynep Sonmez,1,3,Zeynep Sonmez,backhand,,0
+28,Zeynep Sonmez,1,4,Coco Gauff,backhand,,0
+28,Zeynep Sonmez,1,5,Zeynep Sonmez,forehand,,0
+28,Zeynep Sonmez,1,6,Coco Gauff,backhand,,0
+28,Zeynep Sonmez,1,7,Zeynep Sonmez,forehand,,0
+28,Zeynep Sonmez,1,8,Coco Gauff,backhand,,0
+28,Zeynep Sonmez,1,9,Zeynep Sonmez,backhand,,0
+28,Zeynep Sonmez,1,10,Coco Gauff,forehand,,0
+28,Zeynep Sonmez,1,11,Zeynep Sonmez,forehand,,0
+28,Zeynep Sonmez,1,12,Coco Gauff,forehand,,0
+28,Zeynep Sonmez,1,13,Zeynep Sonmez,backhand,unforced error,0
+29,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,fault,1
+29,Zeynep Sonmez,2,1,Zeynep Sonmez,serve,,0
+29,Zeynep Sonmez,2,2,Coco Gauff,backhand,,0
+29,Zeynep Sonmez,2,3,Zeynep Sonmez,backhand,unforced error,0
+30,Coco Gauff,1,1,Coco Gauff,serve,,0
+30,Coco Gauff,1,2,Zeynep Sonmez,backhand,,0
+30,Coco Gauff,1,3,Coco Gauff,forehand,,0
+30,Coco Gauff,1,4,Zeynep Sonmez,backhand,,0
+30,Coco Gauff,1,5,Coco Gauff,forehand,,0
+30,Coco Gauff,1,6,Zeynep Sonmez,backhand,,0
+30,Coco Gauff,1,7,Coco Gauff,overhead,winner,0
+31,Coco Gauff,1,1,Coco Gauff,serve,fault,1
+31,Coco Gauff,2,1,Coco Gauff,serve,double fault,1
+32,Coco Gauff,1,1,Coco Gauff,serve,fault,1
+32,Coco Gauff,2,1,Coco Gauff,serve,,0
+32,Coco Gauff,2,2,Zeynep Sonmez,forehand,,0
+32,Coco Gauff,2,3,Coco Gauff,forehand,,0
+32,Coco Gauff,2,4,Zeynep Sonmez,backhand,,0
+32,Coco Gauff,2,5,Coco Gauff,forehand,,0
+32,Coco Gauff,2,6,Zeynep Sonmez,backhand,unforced error,0
+33,Coco Gauff,1,1,Coco Gauff,serve,fault,1
+33,Coco Gauff,2,1,Coco Gauff,serve,,0
+33,Coco Gauff,2,2,Zeynep Sonmez,backhand,,0
+33,Coco Gauff,2,3,Coco Gauff,backhand,unforced error,0
+34,Coco Gauff,1,1,Coco Gauff,serve,fault,1
+34,Coco Gauff,2,1,Coco Gauff,serve,,0
+34,Coco Gauff,2,2,Zeynep Sonmez,backhand,forced error,0
+35,Coco Gauff,1,1,Coco Gauff,serve,fault,1
+35,Coco Gauff,2,1,Coco Gauff,serve,,0
+35,Coco Gauff,2,2,Zeynep Sonmez,forehand,,0
+35,Coco Gauff,2,3,Coco Gauff,backhand,,0
+35,Coco Gauff,2,4,Zeynep Sonmez,forehand,,0
+35,Coco Gauff,2,5,Coco Gauff,backhand,unforced error,0
+36,Coco Gauff,1,1,Coco Gauff,serve,,0
+36,Coco Gauff,1,2,Zeynep Sonmez,backhand,forced error,0
+37,Coco Gauff,1,1,Coco Gauff,serve,fault,1
+37,Coco Gauff,2,1,Coco Gauff,serve,,0
+37,Coco Gauff,2,2,Zeynep Sonmez,forehand,,0
+37,Coco Gauff,2,3,Coco Gauff,forehand,,0
+37,Coco Gauff,2,4,Zeynep Sonmez,forehand,forced error,0
+38,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,,0
+38,Zeynep Sonmez,1,2,Coco Gauff,forehand,,0
+38,Zeynep Sonmez,1,3,Zeynep Sonmez,forehand,winner,0
+39,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,fault,1
+39,Zeynep Sonmez,2,1,Zeynep Sonmez,serve,,0
+39,Zeynep Sonmez,2,2,Coco Gauff,backhand,,0
+39,Zeynep Sonmez,2,3,Zeynep Sonmez,backhand,,0
+39,Zeynep Sonmez,2,4,Coco Gauff,backhand,,0
+39,Zeynep Sonmez,2,5,Zeynep Sonmez,backhand,,0
+39,Zeynep Sonmez,2,6,Coco Gauff,backhand,,0
+39,Zeynep Sonmez,2,7,Zeynep Sonmez,forehand,,0
+39,Zeynep Sonmez,2,8,Coco Gauff,forehand,,0
+39,Zeynep Sonmez,2,9,Zeynep Sonmez,backhand,unforced error,0
+40,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,fault,1
+40,Zeynep Sonmez,2,1,Zeynep Sonmez,serve,,0
+40,Zeynep Sonmez,2,2,Coco Gauff,forehand,,0
+40,Zeynep Sonmez,2,3,Zeynep Sonmez,forehand,,0
+40,Zeynep Sonmez,2,4,Coco Gauff,backhand,,0
+40,Zeynep Sonmez,2,5,Zeynep Sonmez,backhand,,0
+40,Zeynep Sonmez,2,6,Coco Gauff,backhand,,0
+40,Zeynep Sonmez,2,7,Zeynep Sonmez,backhand,,0
+40,Zeynep Sonmez,2,8,Coco Gauff,forehand,,0
+40,Zeynep Sonmez,2,9,Zeynep Sonmez,forehand,unforced error,0
+41,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,,0
+41,Zeynep Sonmez,1,2,Coco Gauff,forehand,forced error,0
+42,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,,0
+42,Zeynep Sonmez,1,2,Coco Gauff,forehand,,0
+42,Zeynep Sonmez,1,3,Zeynep Sonmez,backhand,,0
+42,Zeynep Sonmez,1,4,Coco Gauff,backhand,forced error,0
+43,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,fault,1
+43,Zeynep Sonmez,2,1,Zeynep Sonmez,serve,,0
+43,Zeynep Sonmez,2,2,Coco Gauff,backhand,,0
+43,Zeynep Sonmez,2,3,Zeynep Sonmez,backhand,,0
+43,Zeynep Sonmez,2,4,Coco Gauff,forehand,,0
+43,Zeynep Sonmez,2,5,Zeynep Sonmez,forehand,,0
+43,Zeynep Sonmez,2,6,Coco Gauff,forehand,forced error,0
+44,Coco Gauff,1,1,Coco Gauff,serve,fault,1
+44,Coco Gauff,2,1,Coco Gauff,serve,,0
+44,Coco Gauff,2,2,Zeynep Sonmez,backhand,,0
+44,Coco Gauff,2,3,Coco Gauff,forehand,,0
+44,Coco Gauff,2,4,Zeynep Sonmez,forehand,,0
+44,Coco Gauff,2,5,Coco Gauff,forehand,,0
+44,Coco Gauff,2,6,Zeynep Sonmez,backhand,,0
+44,Coco Gauff,2,7,Coco Gauff,backhand,,0
+44,Coco Gauff,2,8,Zeynep Sonmez,backhand,,0
+44,Coco Gauff,2,9,Coco Gauff,forehand,,0
+44,Coco Gauff,2,10,Zeynep Sonmez,forehand,unforced error,0
+45,Coco Gauff,1,1,Coco Gauff,serve,fault,1
+45,Coco Gauff,2,1,Coco Gauff,serve,double fault,1
+46,Coco Gauff,1,1,Coco Gauff,serve,fault,1
+46,Coco Gauff,2,1,Coco Gauff,serve,,0
+46,Coco Gauff,2,2,Zeynep Sonmez,backhand,forced error,0
+47,Coco Gauff,1,1,Coco Gauff,serve,,0
+47,Coco Gauff,1,2,Zeynep Sonmez,forehand,,0
+47,Coco Gauff,1,3,Coco Gauff,forehand,,0
+47,Coco Gauff,1,4,Zeynep Sonmez,forehand,,0
+47,Coco Gauff,1,5,Coco Gauff,forehand,,0
+47,Coco Gauff,1,6,Zeynep Sonmez,backhand,,0
+47,Coco Gauff,1,7,Coco Gauff,backhand,,0
+47,Coco Gauff,1,8,Zeynep Sonmez,backhand,winner,0
+48,Coco Gauff,1,1,Coco Gauff,serve,,0
+48,Coco Gauff,1,2,Zeynep Sonmez,forehand,forced error,0
+49,Coco Gauff,1,1,Coco Gauff,serve,,0
+49,Coco Gauff,1,2,Zeynep Sonmez,forehand,forced error,0
+50,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,fault,1
+50,Zeynep Sonmez,2,1,Zeynep Sonmez,serve,,0
+50,Zeynep Sonmez,2,2,Coco Gauff,forehand,,0
+50,Zeynep Sonmez,2,3,Zeynep Sonmez,forehand,unforced error,0
+51,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,fault,1
+51,Zeynep Sonmez,2,1,Zeynep Sonmez,serve,,0
+51,Zeynep Sonmez,2,2,Coco Gauff,backhand,,0
+51,Zeynep Sonmez,2,3,Zeynep Sonmez,backhand,unforced error,0
+52,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,,0
+52,Zeynep Sonmez,1,2,Coco Gauff,forehand,,0
+52,Zeynep Sonmez,1,3,Zeynep Sonmez,forehand,unforced error,0
+53,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,,0
+53,Zeynep Sonmez,1,2,Coco Gauff,backhand,unforced error,0
+54,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,,0
+54,Zeynep Sonmez,1,2,Coco Gauff,forehand,,0
+54,Zeynep Sonmez,1,3,Zeynep Sonmez,backhand,,0
+54,Zeynep Sonmez,1,4,Coco Gauff,forehand,,0
+54,Zeynep Sonmez,1,5,Zeynep Sonmez,forehand,,0
+54,Zeynep Sonmez,1,6,Coco Gauff,backhand,,0
+54,Zeynep Sonmez,1,7,Zeynep Sonmez,forehand,,0
+54,Zeynep Sonmez,1,8,Coco Gauff,backhand,winner,0
+55,Coco Gauff,1,1,Coco Gauff,serve,fault,1
+55,Coco Gauff,2,1,Coco Gauff,serve,,0
+55,Coco Gauff,2,2,Zeynep Sonmez,forehand,,0
+55,Coco Gauff,2,3,Coco Gauff,forehand,,0
+55,Coco Gauff,2,4,Zeynep Sonmez,forehand,unforced error,0
+56,Coco Gauff,1,1,Coco Gauff,serve,ace,0
+57,Coco Gauff,1,1,Coco Gauff,serve,,0
+57,Coco Gauff,1,2,Zeynep Sonmez,backhand,forced error,0
+58,Coco Gauff,1,1,Coco Gauff,serve,fault,1
+58,Coco Gauff,2,1,Coco Gauff,serve,,0
+58,Coco Gauff,2,2,Zeynep Sonmez,backhand,,0
+58,Coco Gauff,2,3,Coco Gauff,backhand,,0
+58,Coco Gauff,2,4,Zeynep Sonmez,forehand,,0
+58,Coco Gauff,2,5,Coco Gauff,forehand,,0
+58,Coco Gauff,2,6,Zeynep Sonmez,forehand,unforced error,0
+59,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,,0
+59,Zeynep Sonmez,1,2,Coco Gauff,forehand,,0
+59,Zeynep Sonmez,1,3,Zeynep Sonmez,forehand,,0
+59,Zeynep Sonmez,1,4,Coco Gauff,forehand,forced error,0
+60,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,fault,1
+60,Zeynep Sonmez,2,1,Zeynep Sonmez,serve,,0
+60,Zeynep Sonmez,2,2,Coco Gauff,backhand,,0
+60,Zeynep Sonmez,2,3,Zeynep Sonmez,backhand,,0
+60,Zeynep Sonmez,2,4,Coco Gauff,forehand,unforced error,0
+61,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,fault,1
+61,Zeynep Sonmez,2,1,Zeynep Sonmez,serve,,0
+61,Zeynep Sonmez,2,2,Coco Gauff,backhand,,0
+61,Zeynep Sonmez,2,3,Zeynep Sonmez,forehand,,0
+61,Zeynep Sonmez,2,4,Coco Gauff,backhand,,0
+61,Zeynep Sonmez,2,5,Zeynep Sonmez,backhand,,0
+61,Zeynep Sonmez,2,6,Coco Gauff,forehand,unforced error,0
+62,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,fault,1
+62,Zeynep Sonmez,2,1,Zeynep Sonmez,serve,,0
+62,Zeynep Sonmez,2,2,Coco Gauff,forehand,,0
+62,Zeynep Sonmez,2,3,Zeynep Sonmez,forehand,forced error,0
+63,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,fault,1
+63,Zeynep Sonmez,2,1,Zeynep Sonmez,serve,,0
+63,Zeynep Sonmez,2,2,Coco Gauff,backhand,,0
+63,Zeynep Sonmez,2,3,Zeynep Sonmez,backhand,forced error,0
+64,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,,0
+64,Zeynep Sonmez,1,2,Coco Gauff,forehand,,0
+64,Zeynep Sonmez,1,3,Zeynep Sonmez,forehand,,0
+64,Zeynep Sonmez,1,4,Coco Gauff,backhand,,0
+64,Zeynep Sonmez,1,5,Zeynep Sonmez,forehand,winner,0
+65,Coco Gauff,1,1,Coco Gauff,serve,,0
+65,Coco Gauff,1,2,Zeynep Sonmez,backhand,forced error,0
+66,Coco Gauff,1,1,Coco Gauff,serve,fault,1
+66,Coco Gauff,2,1,Coco Gauff,serve,,0
+66,Coco Gauff,2,2,Zeynep Sonmez,backhand,,0
+66,Coco Gauff,2,3,Coco Gauff,forehand,,0
+66,Coco Gauff,2,4,Zeynep Sonmez,forehand,,0
+66,Coco Gauff,2,5,Coco Gauff,forehand,forced error,0
+67,Coco Gauff,1,1,Coco Gauff,serve,,0
+67,Coco Gauff,1,2,Zeynep Sonmez,forehand,,0
+67,Coco Gauff,1,3,Coco Gauff,forehand,,0
+67,Coco Gauff,1,4,Zeynep Sonmez,forehand,forced error,0
+68,Coco Gauff,1,1,Coco Gauff,serve,,0
+68,Coco Gauff,1,2,Zeynep Sonmez,backhand,,0
+68,Coco Gauff,1,3,Coco Gauff,backhand,,0
+68,Coco Gauff,1,4,Zeynep Sonmez,backhand,,0
+68,Coco Gauff,1,5,Coco Gauff,forehand,,0
+68,Coco Gauff,1,6,Zeynep Sonmez,backhand,winner,0
+69,Coco Gauff,1,1,Coco Gauff,serve,,0
+69,Coco Gauff,1,2,Zeynep Sonmez,backhand,,0
+69,Coco Gauff,1,3,Coco Gauff,forehand,,0
+69,Coco Gauff,1,4,Zeynep Sonmez,backhand,,0
+69,Coco Gauff,1,5,Coco Gauff,forehand,forced error,0
+70,Coco Gauff,1,1,Coco Gauff,serve,,0
+70,Coco Gauff,1,2,Zeynep Sonmez,backhand,,0
+70,Coco Gauff,1,3,Coco Gauff,forehand,,0
+70,Coco Gauff,1,4,Zeynep Sonmez,backhand,,0
+70,Coco Gauff,1,5,Coco Gauff,forehand,,0
+70,Coco Gauff,1,6,Zeynep Sonmez,backhand,,0
+70,Coco Gauff,1,7,Coco Gauff,backhand,,0
+70,Coco Gauff,1,8,Zeynep Sonmez,backhand,,0
+70,Coco Gauff,1,9,Coco Gauff,forehand,,0
+70,Coco Gauff,1,10,Zeynep Sonmez,forehand,,0
+70,Coco Gauff,1,11,Coco Gauff,forehand,winner,0
+71,Coco Gauff,1,1,Coco Gauff,serve,,0
+71,Coco Gauff,1,2,Zeynep Sonmez,forehand,,0
+71,Coco Gauff,1,3,Coco Gauff,forehand,,0
+71,Coco Gauff,1,4,Zeynep Sonmez,forehand,,0
+71,Coco Gauff,1,5,Coco Gauff,backhand,,0
+71,Coco Gauff,1,6,Zeynep Sonmez,forehand,,0
+71,Coco Gauff,1,7,Coco Gauff,backhand,,0
+71,Coco Gauff,1,8,Zeynep Sonmez,forehand,winner,0
+72,Coco Gauff,1,1,Coco Gauff,serve,,0
+72,Coco Gauff,1,2,Zeynep Sonmez,backhand,,0
+72,Coco Gauff,1,3,Coco Gauff,backhand,,0
+72,Coco Gauff,1,4,Zeynep Sonmez,forehand,,0
+72,Coco Gauff,1,5,Coco Gauff,backhand,,0
+72,Coco Gauff,1,6,Zeynep Sonmez,backhand,,0
+72,Coco Gauff,1,7,Coco Gauff,backhand,,0
+72,Coco Gauff,1,8,Zeynep Sonmez,backhand,,0
+72,Coco Gauff,1,9,Coco Gauff,forehand,,0
+72,Coco Gauff,1,10,Zeynep Sonmez,backhand,winner,0
+73,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,,0
+73,Zeynep Sonmez,1,2,Coco Gauff,forehand,forced error,0
+74,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,fault,1
+74,Zeynep Sonmez,2,1,Zeynep Sonmez,serve,,0
+74,Zeynep Sonmez,2,2,Coco Gauff,backhand,,0
+74,Zeynep Sonmez,2,3,Zeynep Sonmez,backhand,,0
+74,Zeynep Sonmez,2,4,Coco Gauff,backhand,,0
+74,Zeynep Sonmez,2,5,Zeynep Sonmez,forehand,forced error,0
+75,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,fault,1
+75,Zeynep Sonmez,2,1,Zeynep Sonmez,serve,,0
+75,Zeynep Sonmez,2,2,Coco Gauff,forehand,,0
+75,Zeynep Sonmez,2,3,Zeynep Sonmez,forehand,,0
+75,Zeynep Sonmez,2,4,Coco Gauff,backhand,,0
+75,Zeynep Sonmez,2,5,Zeynep Sonmez,backhand,,0
+75,Zeynep Sonmez,2,6,Coco Gauff,backhand,,0
+75,Zeynep Sonmez,2,7,Zeynep Sonmez,backhand,,0
+75,Zeynep Sonmez,2,8,Coco Gauff,forehand,,0
+75,Zeynep Sonmez,2,9,Zeynep Sonmez,backhand,winner,0
+76,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,,0
+76,Zeynep Sonmez,1,2,Coco Gauff,forehand,,0
+76,Zeynep Sonmez,1,3,Zeynep Sonmez,forehand,,0
+76,Zeynep Sonmez,1,4,Coco Gauff,backhand,forced error,0
+77,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,fault,1
+77,Zeynep Sonmez,2,1,Zeynep Sonmez,serve,,0
+77,Zeynep Sonmez,2,2,Coco Gauff,backhand,,0
+77,Zeynep Sonmez,2,3,Zeynep Sonmez,forehand,,0
+77,Zeynep Sonmez,2,4,Coco Gauff,forehand,unforced error,0
+78,Coco Gauff,1,1,Coco Gauff,serve,fault,1
+78,Coco Gauff,2,1,Coco Gauff,serve,,0
+78,Coco Gauff,2,2,Zeynep Sonmez,backhand,,0
+78,Coco Gauff,2,3,Coco Gauff,forehand,,0
+78,Coco Gauff,2,4,Zeynep Sonmez,forehand,,0
+78,Coco Gauff,2,5,Coco Gauff,backhand,,0
+78,Coco Gauff,2,6,Zeynep Sonmez,forehand,,0
+78,Coco Gauff,2,7,Coco Gauff,forehand,,0
+78,Coco Gauff,2,8,Zeynep Sonmez,backhand,,0
+78,Coco Gauff,2,9,Coco Gauff,backhand,,0
+78,Coco Gauff,2,10,Zeynep Sonmez,forehand,,0
+78,Coco Gauff,2,11,Coco Gauff,forehand,,0
+78,Coco Gauff,2,12,Zeynep Sonmez,forehand,,0
+78,Coco Gauff,2,13,Coco Gauff,backhand,,0
+78,Coco Gauff,2,14,Zeynep Sonmez,forehand,winner,0
+79,Coco Gauff,1,1,Coco Gauff,serve,fault,1
+79,Coco Gauff,2,1,Coco Gauff,serve,,0
+79,Coco Gauff,2,2,Zeynep Sonmez,backhand,,0
+79,Coco Gauff,2,3,Coco Gauff,forehand,,0
+79,Coco Gauff,2,4,Zeynep Sonmez,backhand,,0
+79,Coco Gauff,2,5,Coco Gauff,backhand,,0
+79,Coco Gauff,2,6,Zeynep Sonmez,backhand,,0
+79,Coco Gauff,2,7,Coco Gauff,forehand,,0
+79,Coco Gauff,2,8,Zeynep Sonmez,backhand,,0
+79,Coco Gauff,2,9,Coco Gauff,backhand,,0
+79,Coco Gauff,2,10,Zeynep Sonmez,backhand,,0
+79,Coco Gauff,2,11,Coco Gauff,forehand,,0
+79,Coco Gauff,2,12,Zeynep Sonmez,forehand,forced error,0
+80,Coco Gauff,1,1,Coco Gauff,serve,,0
+80,Coco Gauff,1,2,Zeynep Sonmez,backhand,,0
+80,Coco Gauff,1,3,Coco Gauff,forehand,,0
+80,Coco Gauff,1,4,Zeynep Sonmez,forehand,,0
+80,Coco Gauff,1,5,Coco Gauff,forehand,,0
+80,Coco Gauff,1,6,Zeynep Sonmez,forehand,unforced error,0
+81,Coco Gauff,1,1,Coco Gauff,serve,fault,1
+81,Coco Gauff,2,1,Coco Gauff,serve,,0
+81,Coco Gauff,2,2,Zeynep Sonmez,backhand,,0
+81,Coco Gauff,2,3,Coco Gauff,backhand,,0
+81,Coco Gauff,2,4,Zeynep Sonmez,backhand,,0
+81,Coco Gauff,2,5,Coco Gauff,forehand,,0
+81,Coco Gauff,2,6,Zeynep Sonmez,forehand,winner,0
+82,Coco Gauff,1,1,Coco Gauff,serve,,0
+82,Coco Gauff,1,2,Zeynep Sonmez,forehand,,0
+82,Coco Gauff,1,3,Coco Gauff,forehand,,0
+82,Coco Gauff,1,4,Zeynep Sonmez,backhand,,0
+82,Coco Gauff,1,5,Coco Gauff,forehand,,0
+82,Coco Gauff,1,6,Zeynep Sonmez,backhand,winner,0
+83,Coco Gauff,1,1,Coco Gauff,serve,,0
+83,Coco Gauff,1,2,Zeynep Sonmez,forehand,,0
+83,Coco Gauff,1,3,Coco Gauff,forehand,,0
+83,Coco Gauff,1,4,Zeynep Sonmez,backhand,,0
+83,Coco Gauff,1,5,Coco Gauff,forehand,,0
+83,Coco Gauff,1,6,Zeynep Sonmez,forehand,unforced error,0
+84,Coco Gauff,1,1,Coco Gauff,serve,fault,1
+84,Coco Gauff,2,1,Coco Gauff,serve,,0
+84,Coco Gauff,2,2,Zeynep Sonmez,forehand,,0
+84,Coco Gauff,2,3,Coco Gauff,forehand,,0
+84,Coco Gauff,2,4,Zeynep Sonmez,forehand,,0
+84,Coco Gauff,2,5,Coco Gauff,forehand,,0
+84,Coco Gauff,2,6,Zeynep Sonmez,backhand,,0
+84,Coco Gauff,2,7,Coco Gauff,backhand,,0
+84,Coco Gauff,2,8,Zeynep Sonmez,backhand,unforced error,0
+85,Coco Gauff,1,1,Coco Gauff,serve,,0
+85,Coco Gauff,1,2,Zeynep Sonmez,forehand,,0
+85,Coco Gauff,1,3,Coco Gauff,backhand,,0
+85,Coco Gauff,1,4,Zeynep Sonmez,forehand,winner,0
+86,Coco Gauff,1,1,Coco Gauff,serve,,0
+86,Coco Gauff,1,2,Zeynep Sonmez,backhand,,0
+86,Coco Gauff,1,3,Coco Gauff,forehand,winner,0
+87,Coco Gauff,1,1,Coco Gauff,serve,,0
+87,Coco Gauff,1,2,Zeynep Sonmez,backhand,,0
+87,Coco Gauff,1,3,Coco Gauff,forehand,,0
+87,Coco Gauff,1,4,Zeynep Sonmez,backhand,,0
+87,Coco Gauff,1,5,Coco Gauff,backhand,,0
+87,Coco Gauff,1,6,Zeynep Sonmez,forehand,winner,0
+88,Coco Gauff,1,1,Coco Gauff,serve,,0
+88,Coco Gauff,1,2,Zeynep Sonmez,forehand,,0
+88,Coco Gauff,1,3,Coco Gauff,forehand,,0
+88,Coco Gauff,1,4,Zeynep Sonmez,forehand,,0
+88,Coco Gauff,1,5,Coco Gauff,backhand,,0
+88,Coco Gauff,1,6,Zeynep Sonmez,backhand,,0
+88,Coco Gauff,1,7,Coco Gauff,backhand,,0
+88,Coco Gauff,1,8,Zeynep Sonmez,forehand,,0
+88,Coco Gauff,1,9,Coco Gauff,forehand,,0
+88,Coco Gauff,1,10,Zeynep Sonmez,backhand,,0
+88,Coco Gauff,1,11,Coco Gauff,backhand,,0
+88,Coco Gauff,1,12,Zeynep Sonmez,forehand,,0
+88,Coco Gauff,1,13,Coco Gauff,forehand,,0
+88,Coco Gauff,1,14,Zeynep Sonmez,forehand,winner,0
+89,Coco Gauff,1,1,Coco Gauff,serve,,0
+89,Coco Gauff,1,2,Zeynep Sonmez,forehand,,0
+89,Coco Gauff,1,3,Coco Gauff,backhand,winner,0
+90,Coco Gauff,1,1,Coco Gauff,serve,,0
+90,Coco Gauff,1,2,Zeynep Sonmez,forehand,,0
+90,Coco Gauff,1,3,Coco Gauff,forehand,,0
+90,Coco Gauff,1,4,Zeynep Sonmez,backhand,,0
+90,Coco Gauff,1,5,Coco Gauff,forehand,forced error,0
+91,Coco Gauff,1,1,Coco Gauff,serve,fault,1
+91,Coco Gauff,2,1,Coco Gauff,serve,,0
+91,Coco Gauff,2,2,Zeynep Sonmez,forehand,,0
+91,Coco Gauff,2,3,Coco Gauff,backhand,,0
+91,Coco Gauff,2,4,Zeynep Sonmez,forehand,,0
+91,Coco Gauff,2,5,Coco Gauff,backhand,winner,0
+92,Coco Gauff,1,1,Coco Gauff,serve,ace,0
+93,Coco Gauff,1,1,Coco Gauff,serve,,0
+93,Coco Gauff,1,2,Zeynep Sonmez,forehand,forced error,0
+94,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,fault,1
+94,Zeynep Sonmez,2,1,Zeynep Sonmez,serve,,0
+94,Zeynep Sonmez,2,2,Coco Gauff,backhand,,0
+94,Zeynep Sonmez,2,3,Zeynep Sonmez,forehand,,0
+94,Zeynep Sonmez,2,4,Coco Gauff,forehand,,0
+94,Zeynep Sonmez,2,5,Zeynep Sonmez,forehand,,0
+94,Zeynep Sonmez,2,6,Coco Gauff,backhand,,0
+94,Zeynep Sonmez,2,7,Zeynep Sonmez,backhand,,0
+94,Zeynep Sonmez,2,8,Coco Gauff,backhand,,0
+94,Zeynep Sonmez,2,9,Zeynep Sonmez,forehand,,0
+94,Zeynep Sonmez,2,10,Coco Gauff,forehand,,0
+94,Zeynep Sonmez,2,11,Zeynep Sonmez,forehand,,0
+94,Zeynep Sonmez,2,12,Coco Gauff,forehand,,0
+94,Zeynep Sonmez,2,13,Zeynep Sonmez,forehand,,0
+94,Zeynep Sonmez,2,14,Coco Gauff,backhand,,0
+94,Zeynep Sonmez,2,15,Zeynep Sonmez,backhand,,0
+94,Zeynep Sonmez,2,16,Coco Gauff,backhand,,0
+94,Zeynep Sonmez,2,17,Zeynep Sonmez,forehand,,0
+94,Zeynep Sonmez,2,18,Coco Gauff,forehand,,0
+94,Zeynep Sonmez,2,19,Zeynep Sonmez,forehand,,0
+94,Zeynep Sonmez,2,20,Coco Gauff,backhand,,0
+94,Zeynep Sonmez,2,21,Zeynep Sonmez,backhand,forced error,0
+95,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,fault,1
+95,Zeynep Sonmez,2,1,Zeynep Sonmez,serve,,0
+95,Zeynep Sonmez,2,2,Coco Gauff,backhand,,0
+95,Zeynep Sonmez,2,3,Zeynep Sonmez,backhand,unforced error,0
+96,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,fault,1
+96,Zeynep Sonmez,2,1,Zeynep Sonmez,serve,double fault,1
+97,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,,0
+97,Zeynep Sonmez,1,2,Coco Gauff,backhand,,0
+97,Zeynep Sonmez,1,3,Zeynep Sonmez,backhand,,0
+97,Zeynep Sonmez,1,4,Coco Gauff,backhand,,0
+97,Zeynep Sonmez,1,5,Zeynep Sonmez,backhand,,0
+97,Zeynep Sonmez,1,6,Coco Gauff,backhand,unforced error,0
+98,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,fault,1
+98,Zeynep Sonmez,2,1,Zeynep Sonmez,serve,double fault,1
+99,Coco Gauff,1,1,Coco Gauff,serve,fault,1
+99,Coco Gauff,2,1,Coco Gauff,serve,,0
+99,Coco Gauff,2,2,Zeynep Sonmez,backhand,,0
+99,Coco Gauff,2,3,Coco Gauff,forehand,,0
+99,Coco Gauff,2,4,Zeynep Sonmez,backhand,unforced error,0
+100,Coco Gauff,1,1,Coco Gauff,serve,,0
+100,Coco Gauff,1,2,Zeynep Sonmez,forehand,,0
+100,Coco Gauff,1,3,Coco Gauff,forehand,,0
+100,Coco Gauff,1,4,Zeynep Sonmez,backhand,,0
+100,Coco Gauff,1,5,Coco Gauff,backhand,,0
+100,Coco Gauff,1,6,Zeynep Sonmez,backhand,,0
+100,Coco Gauff,1,7,Coco Gauff,backhand,,0
+100,Coco Gauff,1,8,Zeynep Sonmez,forehand,,0
+100,Coco Gauff,1,9,Coco Gauff,forehand,unforced error,0
+101,Coco Gauff,1,1,Coco Gauff,serve,fault,1
+101,Coco Gauff,2,1,Coco Gauff,serve,,0
+101,Coco Gauff,2,2,Zeynep Sonmez,backhand,,0
+101,Coco Gauff,2,3,Coco Gauff,forehand,,0
+101,Coco Gauff,2,4,Zeynep Sonmez,backhand,unforced error,0
+102,Coco Gauff,1,1,Coco Gauff,serve,,0
+102,Coco Gauff,1,2,Zeynep Sonmez,backhand,forced error,0
+103,Coco Gauff,1,1,Coco Gauff,serve,,0
+103,Coco Gauff,1,2,Zeynep Sonmez,backhand,,0
+103,Coco Gauff,1,3,Coco Gauff,forehand,unforced error,0
+104,Coco Gauff,1,1,Coco Gauff,serve,,0
+104,Coco Gauff,1,2,Zeynep Sonmez,forehand,forced error,0
+105,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,fault,1
+105,Zeynep Sonmez,2,1,Zeynep Sonmez,serve,,0
+105,Zeynep Sonmez,2,2,Coco Gauff,backhand,,0
+105,Zeynep Sonmez,2,3,Zeynep Sonmez,backhand,,0
+105,Zeynep Sonmez,2,4,Coco Gauff,forehand,,0
+105,Zeynep Sonmez,2,5,Zeynep Sonmez,forehand,,0
+105,Zeynep Sonmez,2,6,Coco Gauff,forehand,,0
+105,Zeynep Sonmez,2,7,Zeynep Sonmez,forehand,,0
+105,Zeynep Sonmez,2,8,Coco Gauff,backhand,,0
+105,Zeynep Sonmez,2,9,Zeynep Sonmez,backhand,forced error,0
+106,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,fault,1
+106,Zeynep Sonmez,2,1,Zeynep Sonmez,serve,,0
+106,Zeynep Sonmez,2,2,Coco Gauff,backhand,,0
+106,Zeynep Sonmez,2,3,Zeynep Sonmez,backhand,,0
+106,Zeynep Sonmez,2,4,Coco Gauff,backhand,unforced error,0
+107,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,,0
+107,Zeynep Sonmez,1,2,Coco Gauff,backhand,,0
+107,Zeynep Sonmez,1,3,Zeynep Sonmez,forehand,,0
+107,Zeynep Sonmez,1,4,Coco Gauff,forehand,,0
+107,Zeynep Sonmez,1,5,Zeynep Sonmez,backhand,,0
+107,Zeynep Sonmez,1,6,Coco Gauff,backhand,,0
+107,Zeynep Sonmez,1,7,Zeynep Sonmez,forehand,,0
+107,Zeynep Sonmez,1,8,Coco Gauff,forehand,,0
+107,Zeynep Sonmez,1,9,Zeynep Sonmez,forehand,,0
+107,Zeynep Sonmez,1,10,Coco Gauff,forehand,,0
+107,Zeynep Sonmez,1,11,Zeynep Sonmez,backhand,,0
+107,Zeynep Sonmez,1,12,Coco Gauff,backhand,,0
+107,Zeynep Sonmez,1,13,Zeynep Sonmez,forehand,,0
+107,Zeynep Sonmez,1,14,Coco Gauff,forehand,,0
+107,Zeynep Sonmez,1,15,Zeynep Sonmez,forehand,,0
+107,Zeynep Sonmez,1,16,Coco Gauff,backhand,,0
+107,Zeynep Sonmez,1,17,Zeynep Sonmez,backhand,,0
+107,Zeynep Sonmez,1,18,Coco Gauff,forehand,winner,0
+108,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,fault,1
+108,Zeynep Sonmez,2,1,Zeynep Sonmez,serve,,0
+108,Zeynep Sonmez,2,2,Coco Gauff,backhand,,0
+108,Zeynep Sonmez,2,3,Zeynep Sonmez,backhand,,0
+108,Zeynep Sonmez,2,4,Coco Gauff,backhand,forced error,0
+109,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,,0
+109,Zeynep Sonmez,1,2,Coco Gauff,forehand,,0
+109,Zeynep Sonmez,1,3,Zeynep Sonmez,forehand,,0
+109,Zeynep Sonmez,1,4,Coco Gauff,backhand,,0
+109,Zeynep Sonmez,1,5,Zeynep Sonmez,forehand,winner,0
+110,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,fault,1
+110,Zeynep Sonmez,2,1,Zeynep Sonmez,serve,,0
+110,Zeynep Sonmez,2,2,Coco Gauff,backhand,,0
+110,Zeynep Sonmez,2,3,Zeynep Sonmez,backhand,,0
+110,Zeynep Sonmez,2,4,Coco Gauff,backhand,,0
+110,Zeynep Sonmez,2,5,Zeynep Sonmez,forehand,forced error,0
+111,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,,0
+111,Zeynep Sonmez,1,2,Coco Gauff,backhand,,0
+111,Zeynep Sonmez,1,3,Zeynep Sonmez,forehand,,0
+111,Zeynep Sonmez,1,4,Coco Gauff,forehand,,0
+111,Zeynep Sonmez,1,5,Zeynep Sonmez,forehand,,0
+111,Zeynep Sonmez,1,6,Coco Gauff,backhand,,0
+111,Zeynep Sonmez,1,7,Zeynep Sonmez,forehand,unforced error,0
+112,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,,0
+112,Zeynep Sonmez,1,2,Coco Gauff,backhand,,0
+112,Zeynep Sonmez,1,3,Zeynep Sonmez,forehand,winner,0
+113,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,,0
+113,Zeynep Sonmez,1,2,Coco Gauff,forehand,forced error,0
+114,Zeynep Sonmez,1,1,Zeynep Sonmez,serve,,0
+114,Zeynep Sonmez,1,2,Coco Gauff,backhand,,0
+114,Zeynep Sonmez,1,3,Zeynep Sonmez,backhand,,0
+114,Zeynep Sonmez,1,4,Coco Gauff,forehand,unforced error,0
+115,Coco Gauff,1,1,Coco Gauff,serve,,0
+115,Coco Gauff,1,2,Zeynep Sonmez,forehand,forced error,0
+116,Coco Gauff,1,1,Coco Gauff,serve,,0
+116,Coco Gauff,1,2,Zeynep Sonmez,forehand,forced error,0
+117,Coco Gauff,1,1,Coco Gauff,serve,,0
+117,Coco Gauff,1,2,Zeynep Sonmez,forehand,forced error,0
+118,Coco Gauff,1,1,Coco Gauff,serve,fault,1
+118,Coco Gauff,2,1,Coco Gauff,serve,,0
+118,Coco Gauff,2,2,Zeynep Sonmez,backhand,,0
+118,Coco Gauff,2,3,Coco Gauff,backhand,,0
+118,Coco Gauff,2,4,Zeynep Sonmez,forehand,,0
+118,Coco Gauff,2,5,Coco Gauff,backhand,,0
+118,Coco Gauff,2,6,Zeynep Sonmez,forehand,,0
+118,Coco Gauff,2,7,Coco Gauff,forehand,,0
+118,Coco Gauff,2,8,Zeynep Sonmez,forehand,forced error,0

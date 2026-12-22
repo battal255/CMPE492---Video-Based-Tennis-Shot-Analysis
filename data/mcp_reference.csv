@@ -1,0 +1,648 @@
+point,server,seg,shot,player,type,outcome,fault
+1,Casper Ruud,1,1,Casper Ruud,serve,fault,1
+1,Casper Ruud,2,1,Casper Ruud,serve,double fault,1
+2,Casper Ruud,1,1,Casper Ruud,serve,,0
+2,Casper Ruud,1,2,Stefanos Tsitsipas,backhand,,0
+2,Casper Ruud,1,3,Casper Ruud,forehand,,0
+2,Casper Ruud,1,4,Stefanos Tsitsipas,forehand,,0
+2,Casper Ruud,1,5,Casper Ruud,forehand,,0
+2,Casper Ruud,1,6,Stefanos Tsitsipas,forehand,,0
+2,Casper Ruud,1,7,Casper Ruud,forehand,,0
+2,Casper Ruud,1,8,Stefanos Tsitsipas,backhand,,0
+2,Casper Ruud,1,9,Casper Ruud,forehand,,0
+2,Casper Ruud,1,10,Stefanos Tsitsipas,backhand,,0
+2,Casper Ruud,1,11,Casper Ruud,forehand,,0
+2,Casper Ruud,1,12,Stefanos Tsitsipas,backhand,,0
+2,Casper Ruud,1,13,Casper Ruud,forehand,winner,0
+3,Casper Ruud,1,1,Casper Ruud,serve,,0
+3,Casper Ruud,1,2,Stefanos Tsitsipas,backhand,,0
+3,Casper Ruud,1,3,Casper Ruud,forehand,,0
+3,Casper Ruud,1,4,Stefanos Tsitsipas,forehand,,0
+3,Casper Ruud,1,5,Casper Ruud,backhand,unforced error,0
+4,Casper Ruud,1,1,Casper Ruud,serve,,0
+4,Casper Ruud,1,2,Stefanos Tsitsipas,backhand,,0
+4,Casper Ruud,1,3,Casper Ruud,forehand,unforced error,0
+5,Casper Ruud,1,1,Casper Ruud,serve,,0
+5,Casper Ruud,1,2,Stefanos Tsitsipas,backhand,,0
+5,Casper Ruud,1,3,Casper Ruud,forehand,,0
+5,Casper Ruud,1,4,Stefanos Tsitsipas,forehand,,0
+5,Casper Ruud,1,5,Casper Ruud,forehand,,0
+5,Casper Ruud,1,6,Stefanos Tsitsipas,backhand,,0
+5,Casper Ruud,1,7,Casper Ruud,forehand,,0
+5,Casper Ruud,1,8,Stefanos Tsitsipas,backhand,unforced error,0
+6,Casper Ruud,1,1,Casper Ruud,serve,,0
+6,Casper Ruud,1,2,Stefanos Tsitsipas,backhand,,0
+6,Casper Ruud,1,3,Casper Ruud,forehand,,0
+6,Casper Ruud,1,4,Stefanos Tsitsipas,backhand,,0
+6,Casper Ruud,1,5,Casper Ruud,forehand,unforced error,0
+7,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,fault,1
+7,Stefanos Tsitsipas,2,1,Stefanos Tsitsipas,serve,,0
+7,Stefanos Tsitsipas,2,2,Casper Ruud,backhand,,0
+7,Stefanos Tsitsipas,2,3,Stefanos Tsitsipas,backhand,,0
+7,Stefanos Tsitsipas,2,4,Casper Ruud,backhand,,0
+7,Stefanos Tsitsipas,2,5,Stefanos Tsitsipas,backhand,,0
+7,Stefanos Tsitsipas,2,6,Casper Ruud,forehand,,0
+7,Stefanos Tsitsipas,2,7,Stefanos Tsitsipas,forehand,,0
+7,Stefanos Tsitsipas,2,8,Casper Ruud,backhand,,0
+7,Stefanos Tsitsipas,2,9,Stefanos Tsitsipas,backhand,winner,0
+8,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,fault,1
+8,Stefanos Tsitsipas,2,1,Stefanos Tsitsipas,serve,,0
+8,Stefanos Tsitsipas,2,2,Casper Ruud,backhand,,0
+8,Stefanos Tsitsipas,2,3,Stefanos Tsitsipas,forehand,unforced error,0
+9,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,fault,1
+9,Stefanos Tsitsipas,2,1,Stefanos Tsitsipas,serve,,0
+9,Stefanos Tsitsipas,2,2,Casper Ruud,forehand,,0
+9,Stefanos Tsitsipas,2,3,Stefanos Tsitsipas,backhand,unforced error,0
+10,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,,0
+10,Stefanos Tsitsipas,1,2,Casper Ruud,backhand,,0
+10,Stefanos Tsitsipas,1,3,Stefanos Tsitsipas,forehand,winner,0
+11,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,,0
+11,Stefanos Tsitsipas,1,2,Casper Ruud,backhand,,0
+11,Stefanos Tsitsipas,1,3,Stefanos Tsitsipas,forehand,,0
+11,Stefanos Tsitsipas,1,4,Casper Ruud,backhand,forced error,0
+12,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,fault,1
+12,Stefanos Tsitsipas,2,1,Stefanos Tsitsipas,serve,,0
+12,Stefanos Tsitsipas,2,2,Casper Ruud,backhand,,0
+12,Stefanos Tsitsipas,2,3,Stefanos Tsitsipas,forehand,forced error,0
+13,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,fault,1
+13,Stefanos Tsitsipas,2,1,Stefanos Tsitsipas,serve,,0
+13,Stefanos Tsitsipas,2,2,Casper Ruud,forehand,,0
+13,Stefanos Tsitsipas,2,3,Stefanos Tsitsipas,forehand,,0
+13,Stefanos Tsitsipas,2,4,Casper Ruud,forehand,unforced error,0
+14,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,,0
+14,Stefanos Tsitsipas,1,2,Casper Ruud,backhand,forced error,0
+15,Casper Ruud,1,1,Casper Ruud,serve,,0
+15,Casper Ruud,1,2,Stefanos Tsitsipas,backhand,,0
+15,Casper Ruud,1,3,Casper Ruud,forehand,,0
+15,Casper Ruud,1,4,Stefanos Tsitsipas,backhand,,0
+15,Casper Ruud,1,5,Casper Ruud,forehand,,0
+15,Casper Ruud,1,6,Stefanos Tsitsipas,backhand,,0
+15,Casper Ruud,1,7,Casper Ruud,forehand,,0
+15,Casper Ruud,1,8,Stefanos Tsitsipas,backhand,,0
+15,Casper Ruud,1,9,Casper Ruud,backhand,,0
+15,Casper Ruud,1,10,Stefanos Tsitsipas,backhand,unforced error,0
+16,Casper Ruud,1,1,Casper Ruud,serve,,0
+16,Casper Ruud,1,2,Stefanos Tsitsipas,backhand,forced error,0
+17,Casper Ruud,1,1,Casper Ruud,serve,,0
+17,Casper Ruud,1,2,Stefanos Tsitsipas,forehand,forced error,0
+18,Casper Ruud,1,1,Casper Ruud,serve,,0
+18,Casper Ruud,1,2,Stefanos Tsitsipas,backhand,,0
+18,Casper Ruud,1,3,Casper Ruud,forehand,,0
+18,Casper Ruud,1,4,Stefanos Tsitsipas,backhand,unforced error,0
+19,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,fault,1
+19,Stefanos Tsitsipas,2,1,Stefanos Tsitsipas,serve,,0
+19,Stefanos Tsitsipas,2,2,Casper Ruud,backhand,forced error,0
+20,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,fault,1
+20,Stefanos Tsitsipas,2,1,Stefanos Tsitsipas,serve,,0
+20,Stefanos Tsitsipas,2,2,Casper Ruud,backhand,,0
+20,Stefanos Tsitsipas,2,3,Stefanos Tsitsipas,forehand,,0
+20,Stefanos Tsitsipas,2,4,Casper Ruud,backhand,,0
+20,Stefanos Tsitsipas,2,5,Stefanos Tsitsipas,backhand,,0
+20,Stefanos Tsitsipas,2,6,Casper Ruud,backhand,,0
+20,Stefanos Tsitsipas,2,7,Stefanos Tsitsipas,backhand,winner,0
+21,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,,0
+21,Stefanos Tsitsipas,1,2,Casper Ruud,forehand,,0
+21,Stefanos Tsitsipas,1,3,Stefanos Tsitsipas,backhand,,0
+21,Stefanos Tsitsipas,1,4,Casper Ruud,forehand,winner,0
+22,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,,0
+22,Stefanos Tsitsipas,1,2,Casper Ruud,backhand,,0
+22,Stefanos Tsitsipas,1,3,Stefanos Tsitsipas,forehand,winner,0
+23,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,,0
+23,Stefanos Tsitsipas,1,2,Casper Ruud,backhand,forced error,0
+24,Casper Ruud,1,1,Casper Ruud,serve,ace,0
+25,Casper Ruud,1,1,Casper Ruud,serve,,0
+25,Casper Ruud,1,2,Stefanos Tsitsipas,backhand,,0
+25,Casper Ruud,1,3,Casper Ruud,forehand,,0
+25,Casper Ruud,1,4,Stefanos Tsitsipas,forehand,,0
+25,Casper Ruud,1,5,Casper Ruud,forehand,,0
+25,Casper Ruud,1,6,Stefanos Tsitsipas,backhand,,0
+25,Casper Ruud,1,7,Casper Ruud,backhand,,0
+25,Casper Ruud,1,8,Stefanos Tsitsipas,backhand,,0
+25,Casper Ruud,1,9,Casper Ruud,backhand,,0
+25,Casper Ruud,1,10,Stefanos Tsitsipas,forehand,,0
+25,Casper Ruud,1,11,Casper Ruud,overhead,forced error,0
+26,Casper Ruud,1,1,Casper Ruud,serve,,0
+26,Casper Ruud,1,2,Stefanos Tsitsipas,backhand,,0
+26,Casper Ruud,1,3,Casper Ruud,forehand,,0
+26,Casper Ruud,1,4,Stefanos Tsitsipas,backhand,,0
+26,Casper Ruud,1,5,Casper Ruud,forehand,winner,0
+27,Casper Ruud,1,1,Casper Ruud,serve,,0
+27,Casper Ruud,1,2,Stefanos Tsitsipas,forehand,forced error,0
+28,Casper Ruud,1,1,Casper Ruud,serve,,0
+28,Casper Ruud,1,2,Stefanos Tsitsipas,forehand,,0
+28,Casper Ruud,1,3,Casper Ruud,forehand,,0
+28,Casper Ruud,1,4,Stefanos Tsitsipas,backhand,,0
+28,Casper Ruud,1,5,Casper Ruud,forehand,,0
+28,Casper Ruud,1,6,Stefanos Tsitsipas,backhand,forced error,0
+29,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,fault,1
+29,Stefanos Tsitsipas,2,1,Stefanos Tsitsipas,serve,double fault,1
+30,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,,0
+30,Stefanos Tsitsipas,1,2,Casper Ruud,backhand,,0
+30,Stefanos Tsitsipas,1,3,Stefanos Tsitsipas,forehand,,0
+30,Stefanos Tsitsipas,1,4,Casper Ruud,backhand,,0
+30,Stefanos Tsitsipas,1,5,Stefanos Tsitsipas,overhead,forced error,0
+31,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,,0
+31,Stefanos Tsitsipas,1,2,Casper Ruud,backhand,forced error,0
+32,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,,0
+32,Stefanos Tsitsipas,1,2,Casper Ruud,backhand,,0
+32,Stefanos Tsitsipas,1,3,Stefanos Tsitsipas,forehand,,0
+32,Stefanos Tsitsipas,1,4,Casper Ruud,backhand,,0
+32,Stefanos Tsitsipas,1,5,Stefanos Tsitsipas,forehand,,0
+32,Stefanos Tsitsipas,1,6,Casper Ruud,forehand,,0
+32,Stefanos Tsitsipas,1,7,Stefanos Tsitsipas,forehand,,0
+32,Stefanos Tsitsipas,1,8,Casper Ruud,overhead,winner,0
+33,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,fault,1
+33,Stefanos Tsitsipas,2,1,Stefanos Tsitsipas,serve,,0
+33,Stefanos Tsitsipas,2,2,Casper Ruud,forehand,,0
+33,Stefanos Tsitsipas,2,3,Stefanos Tsitsipas,backhand,,0
+33,Stefanos Tsitsipas,2,4,Casper Ruud,backhand,,0
+33,Stefanos Tsitsipas,2,5,Stefanos Tsitsipas,backhand,,0
+33,Stefanos Tsitsipas,2,6,Casper Ruud,backhand,,0
+33,Stefanos Tsitsipas,2,7,Stefanos Tsitsipas,forehand,,0
+33,Stefanos Tsitsipas,2,8,Casper Ruud,forehand,forced error,0
+34,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,,0
+34,Stefanos Tsitsipas,1,2,Casper Ruud,forehand,,0
+34,Stefanos Tsitsipas,1,3,Stefanos Tsitsipas,forehand,,0
+34,Stefanos Tsitsipas,1,4,Casper Ruud,backhand,,0
+34,Stefanos Tsitsipas,1,5,Stefanos Tsitsipas,backhand,forced error,0
+35,Casper Ruud,1,1,Casper Ruud,serve,fault,1
+35,Casper Ruud,2,1,Casper Ruud,serve,,0
+35,Casper Ruud,2,2,Stefanos Tsitsipas,backhand,,0
+35,Casper Ruud,2,3,Casper Ruud,forehand,,0
+35,Casper Ruud,2,4,Stefanos Tsitsipas,backhand,,0
+35,Casper Ruud,2,5,Casper Ruud,forehand,,0
+35,Casper Ruud,2,6,Stefanos Tsitsipas,backhand,,0
+35,Casper Ruud,2,7,Casper Ruud,forehand,,0
+35,Casper Ruud,2,8,Stefanos Tsitsipas,backhand,,0
+35,Casper Ruud,2,9,Casper Ruud,forehand,,0
+35,Casper Ruud,2,10,Stefanos Tsitsipas,forehand,forced error,0
+36,Casper Ruud,1,1,Casper Ruud,serve,,0
+36,Casper Ruud,1,2,Stefanos Tsitsipas,forehand,,0
+36,Casper Ruud,1,3,Casper Ruud,forehand,,0
+36,Casper Ruud,1,4,Stefanos Tsitsipas,backhand,,0
+36,Casper Ruud,1,5,Casper Ruud,backhand,,0
+36,Casper Ruud,1,6,Stefanos Tsitsipas,backhand,,0
+36,Casper Ruud,1,7,Casper Ruud,forehand,,0
+36,Casper Ruud,1,8,Stefanos Tsitsipas,forehand,,0
+36,Casper Ruud,1,9,Casper Ruud,backhand,,0
+36,Casper Ruud,1,10,Stefanos Tsitsipas,backhand,,0
+36,Casper Ruud,1,11,Casper Ruud,forehand,forced error,0
+37,Casper Ruud,1,1,Casper Ruud,serve,fault,1
+37,Casper Ruud,2,1,Casper Ruud,serve,double fault,1
+38,Casper Ruud,1,1,Casper Ruud,serve,,0
+38,Casper Ruud,1,2,Stefanos Tsitsipas,backhand,,0
+38,Casper Ruud,1,3,Casper Ruud,backhand,,0
+38,Casper Ruud,1,4,Stefanos Tsitsipas,forehand,,0
+38,Casper Ruud,1,5,Casper Ruud,forehand,,0
+38,Casper Ruud,1,6,Stefanos Tsitsipas,backhand,,0
+38,Casper Ruud,1,7,Casper Ruud,overhead,winner,0
+39,Casper Ruud,1,1,Casper Ruud,serve,,0
+39,Casper Ruud,1,2,Stefanos Tsitsipas,backhand,forced error,0
+40,Casper Ruud,1,1,Casper Ruud,serve,,0
+40,Casper Ruud,1,2,Stefanos Tsitsipas,backhand,,0
+40,Casper Ruud,1,3,Casper Ruud,forehand,,0
+40,Casper Ruud,1,4,Stefanos Tsitsipas,forehand,forced error,0
+41,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,,0
+41,Stefanos Tsitsipas,1,2,Casper Ruud,backhand,,0
+41,Stefanos Tsitsipas,1,3,Stefanos Tsitsipas,forehand,,0
+41,Stefanos Tsitsipas,1,4,Casper Ruud,backhand,,0
+41,Stefanos Tsitsipas,1,5,Stefanos Tsitsipas,forehand,unforced error,0
+42,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,fault,1
+42,Stefanos Tsitsipas,2,1,Stefanos Tsitsipas,serve,,0
+42,Stefanos Tsitsipas,2,2,Casper Ruud,backhand,,0
+42,Stefanos Tsitsipas,2,3,Stefanos Tsitsipas,backhand,,0
+42,Stefanos Tsitsipas,2,4,Casper Ruud,backhand,,0
+42,Stefanos Tsitsipas,2,5,Stefanos Tsitsipas,forehand,,0
+42,Stefanos Tsitsipas,2,6,Casper Ruud,forehand,,0
+42,Stefanos Tsitsipas,2,7,Stefanos Tsitsipas,forehand,,0
+42,Stefanos Tsitsipas,2,8,Casper Ruud,backhand,,0
+42,Stefanos Tsitsipas,2,9,Stefanos Tsitsipas,backhand,,0
+42,Stefanos Tsitsipas,2,10,Casper Ruud,forehand,,0
+42,Stefanos Tsitsipas,2,11,Stefanos Tsitsipas,backhand,,0
+42,Stefanos Tsitsipas,2,12,Casper Ruud,forehand,unforced error,0
+43,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,,0
+43,Stefanos Tsitsipas,1,2,Casper Ruud,forehand,,0
+43,Stefanos Tsitsipas,1,3,Stefanos Tsitsipas,forehand,,0
+43,Stefanos Tsitsipas,1,4,Casper Ruud,forehand,,0
+43,Stefanos Tsitsipas,1,5,Stefanos Tsitsipas,overhead,winner,0
+44,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,,0
+44,Stefanos Tsitsipas,1,2,Casper Ruud,backhand,,0
+44,Stefanos Tsitsipas,1,3,Stefanos Tsitsipas,forehand,,0
+44,Stefanos Tsitsipas,1,4,Casper Ruud,forehand,,0
+44,Stefanos Tsitsipas,1,5,Stefanos Tsitsipas,forehand,,0
+44,Stefanos Tsitsipas,1,6,Casper Ruud,backhand,unforced error,0
+45,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,fault,1
+45,Stefanos Tsitsipas,2,1,Stefanos Tsitsipas,serve,,0
+45,Stefanos Tsitsipas,2,2,Casper Ruud,forehand,,0
+45,Stefanos Tsitsipas,2,3,Stefanos Tsitsipas,forehand,,0
+45,Stefanos Tsitsipas,2,4,Casper Ruud,backhand,,0
+45,Stefanos Tsitsipas,2,5,Stefanos Tsitsipas,forehand,,0
+45,Stefanos Tsitsipas,2,6,Casper Ruud,backhand,,0
+45,Stefanos Tsitsipas,2,7,Stefanos Tsitsipas,backhand,,0
+45,Stefanos Tsitsipas,2,8,Casper Ruud,forehand,forced error,0
+46,Casper Ruud,1,1,Casper Ruud,serve,,0
+46,Casper Ruud,1,2,Stefanos Tsitsipas,forehand,,0
+46,Casper Ruud,1,3,Casper Ruud,forehand,,0
+46,Casper Ruud,1,4,Stefanos Tsitsipas,forehand,,0
+46,Casper Ruud,1,5,Casper Ruud,backhand,,0
+46,Casper Ruud,1,6,Stefanos Tsitsipas,forehand,,0
+46,Casper Ruud,1,7,Casper Ruud,backhand,,0
+46,Casper Ruud,1,8,Stefanos Tsitsipas,overhead,winner,0
+47,Casper Ruud,1,1,Casper Ruud,serve,fault,1
+47,Casper Ruud,2,1,Casper Ruud,serve,,0
+47,Casper Ruud,2,2,Stefanos Tsitsipas,backhand,forced error,0
+48,Casper Ruud,1,1,Casper Ruud,serve,,0
+48,Casper Ruud,1,2,Stefanos Tsitsipas,backhand,,0
+48,Casper Ruud,1,3,Casper Ruud,forehand,,0
+48,Casper Ruud,1,4,Stefanos Tsitsipas,forehand,,0
+48,Casper Ruud,1,5,Casper Ruud,backhand,,0
+48,Casper Ruud,1,6,Stefanos Tsitsipas,backhand,,0
+48,Casper Ruud,1,7,Casper Ruud,backhand,winner,0
+49,Casper Ruud,1,1,Casper Ruud,serve,,0
+49,Casper Ruud,1,2,Stefanos Tsitsipas,backhand,,0
+49,Casper Ruud,1,3,Casper Ruud,forehand,,0
+49,Casper Ruud,1,4,Stefanos Tsitsipas,forehand,,0
+49,Casper Ruud,1,5,Casper Ruud,forehand,,0
+49,Casper Ruud,1,6,Stefanos Tsitsipas,forehand,,0
+49,Casper Ruud,1,7,Casper Ruud,forehand,,0
+49,Casper Ruud,1,8,Stefanos Tsitsipas,forehand,,0
+49,Casper Ruud,1,9,Casper Ruud,backhand,,0
+49,Casper Ruud,1,10,Stefanos Tsitsipas,forehand,,0
+49,Casper Ruud,1,11,Casper Ruud,backhand,,0
+49,Casper Ruud,1,12,Stefanos Tsitsipas,forehand,winner,0
+50,Casper Ruud,1,1,Casper Ruud,serve,,0
+50,Casper Ruud,1,2,Stefanos Tsitsipas,forehand,forced error,0
+51,Casper Ruud,1,1,Casper Ruud,serve,,0
+51,Casper Ruud,1,2,Stefanos Tsitsipas,backhand,,0
+51,Casper Ruud,1,3,Casper Ruud,forehand,,0
+51,Casper Ruud,1,4,Stefanos Tsitsipas,backhand,forced error,0
+52,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,,0
+52,Stefanos Tsitsipas,1,2,Casper Ruud,forehand,,0
+52,Stefanos Tsitsipas,1,3,Stefanos Tsitsipas,backhand,,0
+52,Stefanos Tsitsipas,1,4,Casper Ruud,backhand,,0
+52,Stefanos Tsitsipas,1,5,Stefanos Tsitsipas,forehand,,0
+52,Stefanos Tsitsipas,1,6,Casper Ruud,forehand,forced error,0
+53,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,,0
+53,Stefanos Tsitsipas,1,2,Casper Ruud,backhand,,0
+53,Stefanos Tsitsipas,1,3,Stefanos Tsitsipas,forehand,,0
+53,Stefanos Tsitsipas,1,4,Casper Ruud,backhand,,0
+53,Stefanos Tsitsipas,1,5,Stefanos Tsitsipas,forehand,,0
+53,Stefanos Tsitsipas,1,6,Casper Ruud,backhand,forced error,0
+54,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,service winner,0
+55,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,,0
+55,Stefanos Tsitsipas,1,2,Casper Ruud,backhand,forced error,0
+56,Casper Ruud,1,1,Casper Ruud,serve,,0
+56,Casper Ruud,1,2,Stefanos Tsitsipas,backhand,forced error,0
+57,Casper Ruud,1,1,Casper Ruud,serve,,0
+57,Casper Ruud,1,2,Stefanos Tsitsipas,forehand,,0
+57,Casper Ruud,1,3,Casper Ruud,forehand,,0
+57,Casper Ruud,1,4,Stefanos Tsitsipas,forehand,,0
+57,Casper Ruud,1,5,Casper Ruud,forehand,,0
+57,Casper Ruud,1,6,Stefanos Tsitsipas,forehand,,0
+57,Casper Ruud,1,7,Casper Ruud,backhand,forced error,0
+58,Casper Ruud,1,1,Casper Ruud,serve,fault,1
+58,Casper Ruud,2,1,Casper Ruud,serve,,0
+58,Casper Ruud,2,2,Stefanos Tsitsipas,forehand,,0
+58,Casper Ruud,2,3,Casper Ruud,forehand,unforced error,0
+59,Casper Ruud,1,1,Casper Ruud,serve,fault,1
+59,Casper Ruud,2,1,Casper Ruud,serve,,0
+59,Casper Ruud,2,2,Stefanos Tsitsipas,backhand,,0
+59,Casper Ruud,2,3,Casper Ruud,forehand,,0
+59,Casper Ruud,2,4,Stefanos Tsitsipas,backhand,,0
+59,Casper Ruud,2,5,Casper Ruud,forehand,winner,0
+60,Casper Ruud,1,1,Casper Ruud,serve,,0
+60,Casper Ruud,1,2,Stefanos Tsitsipas,forehand,,0
+60,Casper Ruud,1,3,Casper Ruud,backhand,,0
+60,Casper Ruud,1,4,Stefanos Tsitsipas,forehand,,0
+60,Casper Ruud,1,5,Casper Ruud,backhand,,0
+60,Casper Ruud,1,6,Stefanos Tsitsipas,forehand,,0
+60,Casper Ruud,1,7,Casper Ruud,backhand,,0
+60,Casper Ruud,1,8,Stefanos Tsitsipas,backhand,,0
+60,Casper Ruud,1,9,Casper Ruud,forehand,,0
+60,Casper Ruud,1,10,Stefanos Tsitsipas,forehand,,0
+60,Casper Ruud,1,11,Casper Ruud,forehand,winner,0
+61,Casper Ruud,1,1,Casper Ruud,serve,fault,1
+61,Casper Ruud,2,1,Casper Ruud,serve,,0
+61,Casper Ruud,2,2,Stefanos Tsitsipas,forehand,,0
+61,Casper Ruud,2,3,Casper Ruud,forehand,,0
+61,Casper Ruud,2,4,Stefanos Tsitsipas,forehand,,0
+61,Casper Ruud,2,5,Casper Ruud,forehand,,0
+61,Casper Ruud,2,6,Stefanos Tsitsipas,backhand,,0
+61,Casper Ruud,2,7,Casper Ruud,forehand,,0
+61,Casper Ruud,2,8,Stefanos Tsitsipas,backhand,,0
+61,Casper Ruud,2,9,Casper Ruud,backhand,,0
+61,Casper Ruud,2,10,Stefanos Tsitsipas,forehand,,0
+61,Casper Ruud,2,11,Casper Ruud,forehand,,0
+61,Casper Ruud,2,12,Stefanos Tsitsipas,backhand,,0
+61,Casper Ruud,2,13,Casper Ruud,backhand,winner,0
+62,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,fault,1
+62,Stefanos Tsitsipas,2,1,Stefanos Tsitsipas,serve,,0
+62,Stefanos Tsitsipas,2,2,Casper Ruud,forehand,,0
+62,Stefanos Tsitsipas,2,3,Stefanos Tsitsipas,forehand,,0
+62,Stefanos Tsitsipas,2,4,Casper Ruud,forehand,,0
+62,Stefanos Tsitsipas,2,5,Stefanos Tsitsipas,backhand,unforced error,0
+63,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,fault,1
+63,Stefanos Tsitsipas,2,1,Stefanos Tsitsipas,serve,,0
+63,Stefanos Tsitsipas,2,2,Casper Ruud,forehand,,0
+63,Stefanos Tsitsipas,2,3,Stefanos Tsitsipas,forehand,,0
+63,Stefanos Tsitsipas,2,4,Casper Ruud,forehand,,0
+63,Stefanos Tsitsipas,2,5,Stefanos Tsitsipas,forehand,,0
+63,Stefanos Tsitsipas,2,6,Casper Ruud,backhand,,0
+63,Stefanos Tsitsipas,2,7,Stefanos Tsitsipas,forehand,,0
+63,Stefanos Tsitsipas,2,8,Casper Ruud,forehand,,0
+63,Stefanos Tsitsipas,2,9,Stefanos Tsitsipas,forehand,winner,0
+64,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,,0
+64,Stefanos Tsitsipas,1,2,Casper Ruud,forehand,,0
+64,Stefanos Tsitsipas,1,3,Stefanos Tsitsipas,forehand,,0
+64,Stefanos Tsitsipas,1,4,Casper Ruud,backhand,winner,0
+65,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,fault,1
+65,Stefanos Tsitsipas,2,1,Stefanos Tsitsipas,serve,,0
+65,Stefanos Tsitsipas,2,2,Casper Ruud,backhand,,0
+65,Stefanos Tsitsipas,2,3,Stefanos Tsitsipas,forehand,,0
+65,Stefanos Tsitsipas,2,4,Casper Ruud,forehand,winner,0
+66,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,fault,1
+66,Stefanos Tsitsipas,2,1,Stefanos Tsitsipas,serve,,0
+66,Stefanos Tsitsipas,2,2,Casper Ruud,forehand,,0
+66,Stefanos Tsitsipas,2,3,Stefanos Tsitsipas,forehand,,0
+66,Stefanos Tsitsipas,2,4,Casper Ruud,forehand,,0
+66,Stefanos Tsitsipas,2,5,Stefanos Tsitsipas,forehand,,0
+66,Stefanos Tsitsipas,2,6,Casper Ruud,backhand,,0
+66,Stefanos Tsitsipas,2,7,Stefanos Tsitsipas,forehand,forced error,0
+67,Casper Ruud,1,1,Casper Ruud,serve,,0
+67,Casper Ruud,1,2,Stefanos Tsitsipas,forehand,forced error,0
+68,Casper Ruud,1,1,Casper Ruud,serve,,0
+68,Casper Ruud,1,2,Stefanos Tsitsipas,backhand,forced error,0
+69,Casper Ruud,1,1,Casper Ruud,serve,fault,1
+69,Casper Ruud,2,1,Casper Ruud,serve,,0
+69,Casper Ruud,2,2,Stefanos Tsitsipas,backhand,,0
+69,Casper Ruud,2,3,Casper Ruud,backhand,,0
+69,Casper Ruud,2,4,Stefanos Tsitsipas,backhand,,0
+69,Casper Ruud,2,5,Casper Ruud,backhand,,0
+69,Casper Ruud,2,6,Stefanos Tsitsipas,backhand,unforced error,0
+70,Casper Ruud,1,1,Casper Ruud,serve,,0
+70,Casper Ruud,1,2,Stefanos Tsitsipas,backhand,,0
+70,Casper Ruud,1,3,Casper Ruud,forehand,winner,0
+71,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,,0
+71,Stefanos Tsitsipas,1,2,Casper Ruud,backhand,,0
+71,Stefanos Tsitsipas,1,3,Stefanos Tsitsipas,forehand,,0
+71,Stefanos Tsitsipas,1,4,Casper Ruud,backhand,,0
+71,Stefanos Tsitsipas,1,5,Stefanos Tsitsipas,forehand,,0
+71,Stefanos Tsitsipas,1,6,Casper Ruud,forehand,,0
+71,Stefanos Tsitsipas,1,7,Stefanos Tsitsipas,forehand,unforced error,0
+72,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,,0
+72,Stefanos Tsitsipas,1,2,Casper Ruud,backhand,,0
+72,Stefanos Tsitsipas,1,3,Stefanos Tsitsipas,forehand,,0
+72,Stefanos Tsitsipas,1,4,Casper Ruud,backhand,,0
+72,Stefanos Tsitsipas,1,5,Stefanos Tsitsipas,forehand,,0
+72,Stefanos Tsitsipas,1,6,Casper Ruud,backhand,,0
+72,Stefanos Tsitsipas,1,7,Stefanos Tsitsipas,backhand,,0
+72,Stefanos Tsitsipas,1,8,Casper Ruud,forehand,,0
+72,Stefanos Tsitsipas,1,9,Stefanos Tsitsipas,overhead,winner,0
+73,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,fault,1
+73,Stefanos Tsitsipas,2,1,Stefanos Tsitsipas,serve,,0
+73,Stefanos Tsitsipas,2,2,Casper Ruud,forehand,,0
+73,Stefanos Tsitsipas,2,3,Stefanos Tsitsipas,forehand,,0
+73,Stefanos Tsitsipas,2,4,Casper Ruud,backhand,,0
+73,Stefanos Tsitsipas,2,5,Stefanos Tsitsipas,forehand,,0
+73,Stefanos Tsitsipas,2,6,Casper Ruud,backhand,,0
+73,Stefanos Tsitsipas,2,7,Stefanos Tsitsipas,backhand,,0
+73,Stefanos Tsitsipas,2,8,Casper Ruud,forehand,,0
+73,Stefanos Tsitsipas,2,9,Stefanos Tsitsipas,forehand,,0
+73,Stefanos Tsitsipas,2,10,Casper Ruud,forehand,,0
+73,Stefanos Tsitsipas,2,11,Stefanos Tsitsipas,backhand,,0
+73,Stefanos Tsitsipas,2,12,Casper Ruud,forehand,,0
+73,Stefanos Tsitsipas,2,13,Stefanos Tsitsipas,forehand,,0
+73,Stefanos Tsitsipas,2,14,Casper Ruud,forehand,,0
+73,Stefanos Tsitsipas,2,15,Stefanos Tsitsipas,backhand,,0
+73,Stefanos Tsitsipas,2,16,Casper Ruud,backhand,,0
+73,Stefanos Tsitsipas,2,17,Stefanos Tsitsipas,forehand,,0
+73,Stefanos Tsitsipas,2,18,Casper Ruud,forehand,,0
+73,Stefanos Tsitsipas,2,19,Stefanos Tsitsipas,backhand,,0
+73,Stefanos Tsitsipas,2,20,Casper Ruud,backhand,,0
+73,Stefanos Tsitsipas,2,21,Stefanos Tsitsipas,overhead,winner,0
+74,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,,0
+74,Stefanos Tsitsipas,1,2,Casper Ruud,forehand,,0
+74,Stefanos Tsitsipas,1,3,Stefanos Tsitsipas,forehand,winner,0
+75,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,fault,1
+75,Stefanos Tsitsipas,2,1,Stefanos Tsitsipas,serve,double fault,1
+76,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,fault,1
+76,Stefanos Tsitsipas,2,1,Stefanos Tsitsipas,serve,double fault,1
+77,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,fault,1
+77,Stefanos Tsitsipas,2,1,Stefanos Tsitsipas,serve,,0
+77,Stefanos Tsitsipas,2,2,Casper Ruud,forehand,,0
+77,Stefanos Tsitsipas,2,3,Stefanos Tsitsipas,backhand,,0
+77,Stefanos Tsitsipas,2,4,Casper Ruud,forehand,,0
+77,Stefanos Tsitsipas,2,5,Stefanos Tsitsipas,backhand,,0
+77,Stefanos Tsitsipas,2,6,Casper Ruud,forehand,,0
+77,Stefanos Tsitsipas,2,7,Stefanos Tsitsipas,backhand,winner,0
+78,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,ace,0
+79,Casper Ruud,1,1,Casper Ruud,serve,,0
+79,Casper Ruud,1,2,Stefanos Tsitsipas,forehand,,0
+79,Casper Ruud,1,3,Casper Ruud,forehand,,0
+79,Casper Ruud,1,4,Stefanos Tsitsipas,backhand,,0
+79,Casper Ruud,1,5,Casper Ruud,forehand,winner,0
+80,Casper Ruud,1,1,Casper Ruud,serve,,0
+80,Casper Ruud,1,2,Stefanos Tsitsipas,backhand,forced error,0
+81,Casper Ruud,1,1,Casper Ruud,serve,,0
+81,Casper Ruud,1,2,Stefanos Tsitsipas,forehand,forced error,0
+82,Casper Ruud,1,1,Casper Ruud,serve,,0
+82,Casper Ruud,1,2,Stefanos Tsitsipas,forehand,,0
+82,Casper Ruud,1,3,Casper Ruud,forehand,,0
+82,Casper Ruud,1,4,Stefanos Tsitsipas,backhand,,0
+82,Casper Ruud,1,5,Casper Ruud,backhand,,0
+82,Casper Ruud,1,6,Stefanos Tsitsipas,forehand,,0
+82,Casper Ruud,1,7,Casper Ruud,forehand,,0
+82,Casper Ruud,1,8,Stefanos Tsitsipas,backhand,,0
+82,Casper Ruud,1,9,Casper Ruud,forehand,forced error,0
+83,Casper Ruud,1,1,Casper Ruud,serve,,0
+83,Casper Ruud,1,2,Stefanos Tsitsipas,backhand,forced error,0
+84,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,fault,1
+84,Stefanos Tsitsipas,2,1,Stefanos Tsitsipas,serve,,0
+84,Stefanos Tsitsipas,2,2,Casper Ruud,backhand,,0
+84,Stefanos Tsitsipas,2,3,Stefanos Tsitsipas,backhand,,0
+84,Stefanos Tsitsipas,2,4,Casper Ruud,backhand,,0
+84,Stefanos Tsitsipas,2,5,Stefanos Tsitsipas,forehand,,0
+84,Stefanos Tsitsipas,2,6,Casper Ruud,forehand,,0
+84,Stefanos Tsitsipas,2,7,Stefanos Tsitsipas,forehand,forced error,0
+85,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,,0
+85,Stefanos Tsitsipas,1,2,Casper Ruud,backhand,,0
+85,Stefanos Tsitsipas,1,3,Stefanos Tsitsipas,forehand,,0
+85,Stefanos Tsitsipas,1,4,Casper Ruud,forehand,winner,0
+86,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,fault,1
+86,Stefanos Tsitsipas,2,1,Stefanos Tsitsipas,serve,,0
+86,Stefanos Tsitsipas,2,2,Casper Ruud,forehand,,0
+86,Stefanos Tsitsipas,2,3,Stefanos Tsitsipas,forehand,unforced error,0
+87,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,,0
+87,Stefanos Tsitsipas,1,2,Casper Ruud,forehand,,0
+87,Stefanos Tsitsipas,1,3,Stefanos Tsitsipas,forehand,unforced error,0
+88,Casper Ruud,1,1,Casper Ruud,serve,,0
+88,Casper Ruud,1,2,Stefanos Tsitsipas,backhand,,0
+88,Casper Ruud,1,3,Casper Ruud,forehand,,0
+88,Casper Ruud,1,4,Stefanos Tsitsipas,backhand,,0
+88,Casper Ruud,1,5,Casper Ruud,forehand,,0
+88,Casper Ruud,1,6,Stefanos Tsitsipas,backhand,,0
+88,Casper Ruud,1,7,Casper Ruud,forehand,,0
+88,Casper Ruud,1,8,Stefanos Tsitsipas,backhand,,0
+88,Casper Ruud,1,9,Casper Ruud,forehand,,0
+88,Casper Ruud,1,10,Stefanos Tsitsipas,forehand,,0
+88,Casper Ruud,1,11,Casper Ruud,backhand,,0
+88,Casper Ruud,1,12,Stefanos Tsitsipas,backhand,,0
+88,Casper Ruud,1,13,Casper Ruud,backhand,,0
+88,Casper Ruud,1,14,Stefanos Tsitsipas,backhand,,0
+88,Casper Ruud,1,15,Casper Ruud,backhand,unforced error,0
+89,Casper Ruud,1,1,Casper Ruud,serve,,0
+89,Casper Ruud,1,2,Stefanos Tsitsipas,backhand,forced error,0
+90,Casper Ruud,1,1,Casper Ruud,serve,fault,1
+90,Casper Ruud,2,1,Casper Ruud,serve,,0
+90,Casper Ruud,2,2,Stefanos Tsitsipas,forehand,,0
+90,Casper Ruud,2,3,Casper Ruud,backhand,unforced error,0
+91,Casper Ruud,1,1,Casper Ruud,serve,,0
+91,Casper Ruud,1,2,Stefanos Tsitsipas,backhand,,0
+91,Casper Ruud,1,3,Casper Ruud,forehand,,0
+91,Casper Ruud,1,4,Stefanos Tsitsipas,backhand,,0
+91,Casper Ruud,1,5,Casper Ruud,forehand,,0
+91,Casper Ruud,1,6,Stefanos Tsitsipas,backhand,unforced error,0
+92,Casper Ruud,1,1,Casper Ruud,serve,,0
+92,Casper Ruud,1,2,Stefanos Tsitsipas,forehand,,0
+92,Casper Ruud,1,3,Casper Ruud,forehand,,0
+92,Casper Ruud,1,4,Stefanos Tsitsipas,backhand,,0
+92,Casper Ruud,1,5,Casper Ruud,forehand,,0
+92,Casper Ruud,1,6,Stefanos Tsitsipas,forehand,,0
+92,Casper Ruud,1,7,Casper Ruud,backhand,winner,0
+93,Casper Ruud,1,1,Casper Ruud,serve,,0
+93,Casper Ruud,1,2,Stefanos Tsitsipas,backhand,,0
+93,Casper Ruud,1,3,Casper Ruud,forehand,,0
+93,Casper Ruud,1,4,Stefanos Tsitsipas,backhand,,0
+93,Casper Ruud,1,5,Casper Ruud,forehand,,0
+93,Casper Ruud,1,6,Stefanos Tsitsipas,backhand,,0
+93,Casper Ruud,1,7,Casper Ruud,backhand,,0
+93,Casper Ruud,1,8,Stefanos Tsitsipas,backhand,,0
+93,Casper Ruud,1,9,Casper Ruud,backhand,winner,0
+94,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,,0
+94,Stefanos Tsitsipas,1,2,Casper Ruud,backhand,,0
+94,Stefanos Tsitsipas,1,3,Stefanos Tsitsipas,forehand,,0
+94,Stefanos Tsitsipas,1,4,Casper Ruud,backhand,forced error,0
+95,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,fault,1
+95,Stefanos Tsitsipas,2,1,Stefanos Tsitsipas,serve,,0
+95,Stefanos Tsitsipas,2,2,Casper Ruud,backhand,,0
+95,Stefanos Tsitsipas,2,3,Stefanos Tsitsipas,forehand,,0
+95,Stefanos Tsitsipas,2,4,Casper Ruud,forehand,unforced error,0
+96,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,fault,1
+96,Stefanos Tsitsipas,2,1,Stefanos Tsitsipas,serve,,0
+96,Stefanos Tsitsipas,2,2,Casper Ruud,backhand,,0
+96,Stefanos Tsitsipas,2,3,Stefanos Tsitsipas,forehand,unforced error,0
+97,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,,0
+97,Stefanos Tsitsipas,1,2,Casper Ruud,backhand,,0
+97,Stefanos Tsitsipas,1,3,Stefanos Tsitsipas,forehand,,0
+97,Stefanos Tsitsipas,1,4,Casper Ruud,forehand,,0
+97,Stefanos Tsitsipas,1,5,Stefanos Tsitsipas,forehand,forced error,0
+98,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,,0
+98,Stefanos Tsitsipas,1,2,Casper Ruud,backhand,,0
+98,Stefanos Tsitsipas,1,3,Stefanos Tsitsipas,backhand,,0
+98,Stefanos Tsitsipas,1,4,Casper Ruud,backhand,,0
+98,Stefanos Tsitsipas,1,5,Stefanos Tsitsipas,forehand,,0
+98,Stefanos Tsitsipas,1,6,Casper Ruud,forehand,,0
+98,Stefanos Tsitsipas,1,7,Stefanos Tsitsipas,forehand,,0
+98,Stefanos Tsitsipas,1,8,Casper Ruud,forehand,,0
+98,Stefanos Tsitsipas,1,9,Stefanos Tsitsipas,forehand,,0
+98,Stefanos Tsitsipas,1,10,Casper Ruud,backhand,,0
+98,Stefanos Tsitsipas,1,11,Stefanos Tsitsipas,forehand,,0
+98,Stefanos Tsitsipas,1,12,Casper Ruud,forehand,,0
+98,Stefanos Tsitsipas,1,13,Stefanos Tsitsipas,backhand,unforced error,0
+99,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,,0
+99,Stefanos Tsitsipas,1,2,Casper Ruud,backhand,,0
+99,Stefanos Tsitsipas,1,3,Stefanos Tsitsipas,forehand,,0
+99,Stefanos Tsitsipas,1,4,Casper Ruud,forehand,forced error,0
+100,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,,0
+100,Stefanos Tsitsipas,1,2,Casper Ruud,forehand,,0
+100,Stefanos Tsitsipas,1,3,Stefanos Tsitsipas,forehand,unforced error,0
+101,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,,0
+101,Stefanos Tsitsipas,1,2,Casper Ruud,backhand,,0
+101,Stefanos Tsitsipas,1,3,Stefanos Tsitsipas,forehand,,0
+101,Stefanos Tsitsipas,1,4,Casper Ruud,forehand,unforced error,0
+102,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,ace,0
+103,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,fault,1
+103,Stefanos Tsitsipas,2,1,Stefanos Tsitsipas,serve,,0
+103,Stefanos Tsitsipas,2,2,Casper Ruud,forehand,,0
+103,Stefanos Tsitsipas,2,3,Stefanos Tsitsipas,forehand,,0
+103,Stefanos Tsitsipas,2,4,Casper Ruud,backhand,,0
+103,Stefanos Tsitsipas,2,5,Stefanos Tsitsipas,forehand,,0
+103,Stefanos Tsitsipas,2,6,Casper Ruud,backhand,,0
+103,Stefanos Tsitsipas,2,7,Stefanos Tsitsipas,backhand,,0
+103,Stefanos Tsitsipas,2,8,Casper Ruud,backhand,forced error,0
+104,Casper Ruud,1,1,Casper Ruud,serve,,0
+104,Casper Ruud,1,2,Stefanos Tsitsipas,backhand,,0
+104,Casper Ruud,1,3,Casper Ruud,forehand,,0
+104,Casper Ruud,1,4,Stefanos Tsitsipas,backhand,,0
+104,Casper Ruud,1,5,Casper Ruud,forehand,,0
+104,Casper Ruud,1,6,Stefanos Tsitsipas,forehand,,0
+104,Casper Ruud,1,7,Casper Ruud,overhead,winner,0
+105,Casper Ruud,1,1,Casper Ruud,serve,,0
+105,Casper Ruud,1,2,Stefanos Tsitsipas,backhand,,0
+105,Casper Ruud,1,3,Casper Ruud,forehand,,0
+105,Casper Ruud,1,4,Stefanos Tsitsipas,forehand,forced error,0
+106,Casper Ruud,1,1,Casper Ruud,serve,ace,0
+107,Casper Ruud,1,1,Casper Ruud,serve,,0
+107,Casper Ruud,1,2,Stefanos Tsitsipas,forehand,,0
+107,Casper Ruud,1,3,Casper Ruud,forehand,,0
+107,Casper Ruud,1,4,Stefanos Tsitsipas,backhand,,0
+107,Casper Ruud,1,5,Casper Ruud,forehand,,0
+107,Casper Ruud,1,6,Stefanos Tsitsipas,backhand,unforced error,0
+108,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,fault,1
+108,Stefanos Tsitsipas,2,1,Stefanos Tsitsipas,serve,double fault,1
+109,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,fault,1
+109,Stefanos Tsitsipas,2,1,Stefanos Tsitsipas,serve,,0
+109,Stefanos Tsitsipas,2,2,Casper Ruud,forehand,,0
+109,Stefanos Tsitsipas,2,3,Stefanos Tsitsipas,backhand,,0
+109,Stefanos Tsitsipas,2,4,Casper Ruud,forehand,unforced error,0
+110,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,,0
+110,Stefanos Tsitsipas,1,2,Casper Ruud,backhand,,0
+110,Stefanos Tsitsipas,1,3,Stefanos Tsitsipas,forehand,unforced error,0
+111,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,ace,0
+112,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,,0
+112,Stefanos Tsitsipas,1,2,Casper Ruud,forehand,,0
+112,Stefanos Tsitsipas,1,3,Stefanos Tsitsipas,forehand,,0
+112,Stefanos Tsitsipas,1,4,Casper Ruud,backhand,,0
+112,Stefanos Tsitsipas,1,5,Stefanos Tsitsipas,forehand,,0
+112,Stefanos Tsitsipas,1,6,Casper Ruud,backhand,,0
+112,Stefanos Tsitsipas,1,7,Stefanos Tsitsipas,backhand,,0
+112,Stefanos Tsitsipas,1,8,Casper Ruud,backhand,,0
+112,Stefanos Tsitsipas,1,9,Stefanos Tsitsipas,backhand,,0
+112,Stefanos Tsitsipas,1,10,Casper Ruud,forehand,,0
+112,Stefanos Tsitsipas,1,11,Stefanos Tsitsipas,forehand,,0
+112,Stefanos Tsitsipas,1,12,Casper Ruud,forehand,unforced error,0
+113,Stefanos Tsitsipas,1,1,Stefanos Tsitsipas,serve,,0
+113,Stefanos Tsitsipas,1,2,Casper Ruud,backhand,,0
+113,Stefanos Tsitsipas,1,3,Stefanos Tsitsipas,forehand,,0
+113,Stefanos Tsitsipas,1,4,Casper Ruud,backhand,,0
+113,Stefanos Tsitsipas,1,5,Stefanos Tsitsipas,forehand,winner,0
+114,Casper Ruud,1,1,Casper Ruud,serve,fault,1
+114,Casper Ruud,2,1,Casper Ruud,serve,,0
+114,Casper Ruud,2,2,Stefanos Tsitsipas,forehand,,0
+114,Casper Ruud,2,3,Casper Ruud,backhand,,0
+114,Casper Ruud,2,4,Stefanos Tsitsipas,forehand,unforced error,0
+115,Casper Ruud,1,1,Casper Ruud,serve,,0
+115,Casper Ruud,1,2,Stefanos Tsitsipas,backhand,,0
+115,Casper Ruud,1,3,Casper Ruud,forehand,,0
+115,Casper Ruud,1,4,Stefanos Tsitsipas,forehand,forced error,0
+116,Casper Ruud,1,1,Casper Ruud,serve,,0
+116,Casper Ruud,1,2,Stefanos Tsitsipas,backhand,,0
+116,Casper Ruud,1,3,Casper Ruud,forehand,,0
+116,Casper Ruud,1,4,Stefanos Tsitsipas,forehand,,0
+116,Casper Ruud,1,5,Casper Ruud,forehand,,0
+116,Casper Ruud,1,6,Stefanos Tsitsipas,backhand,,0
+116,Casper Ruud,1,7,Casper Ruud,backhand,,0
+116,Casper Ruud,1,8,Stefanos Tsitsipas,forehand,,0
+116,Casper Ruud,1,9,Casper Ruud,forehand,,0
+116,Casper Ruud,1,10,Stefanos Tsitsipas,forehand,unforced error,0
+117,Casper Ruud,1,1,Casper Ruud,serve,fault,1
+117,Casper Ruud,2,1,Casper Ruud,serve,,0
+117,Casper Ruud,2,2,Stefanos Tsitsipas,backhand,,0
+117,Casper Ruud,2,3,Casper Ruud,backhand,,0
+117,Casper Ruud,2,4,Stefanos Tsitsipas,forehand,,0
+117,Casper Ruud,2,5,Casper Ruud,forehand,,0
+117,Casper Ruud,2,6,Stefanos Tsitsipas,forehand,,0
+117,Casper Ruud,2,7,Casper Ruud,backhand,,0
+117,Casper Ruud,2,8,Stefanos Tsitsipas,forehand,,0
+117,Casper Ruud,2,9,Casper Ruud,backhand,,0
+117,Casper Ruud,2,10,Stefanos Tsitsipas,forehand,unforced error,0

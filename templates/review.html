@@ -1,0 +1,35 @@
+<section id="review">
+<div class="profiles">
+{% for card in cards %}
+<div class="player p{{card.pid}}">
+<div class="apart"><strong>{{card.name}}</strong><small>{{card.total}} SHOT{{"S" if card.total != 1 else ""}}</small></div>
+<div class="stat">{% for label, count in [('Serves',card.serve),('Forehands',card.forehand),('Backhands',card.backhand)] %}<div>{{label}}<b>{{count}}</b></div>{% endfor %}</div>
+<div class="mix">{% for k in ['serve','forehand','backhand'] %}<span class="{{k}}" style="width:{{100*card[k]/(card.total or 1)}}%"></span>{% endfor %}</div>
+<small>{{card.rallies}} {{"rallies" if card.rallies != 1 else "rally"}} · {{card.review}} to review</small>
+</div>
+{% endfor %}
+</div>
+<div class="apart"><h3>Video review</h3><label class="box-toggle"><input type="checkbox" id="boxes" checked> Player labels</label></div>
+<div class="replay">
+<div>
+<div class="stage"><video playsinline controls preload="metadata" id="film" src="/media/{{m.id}}"></video><canvas id="overlay"></canvas></div>
+<div class="apart controls"><button id="prev">‹ Previous</button><output id="now" aria-live="polite"></output><button id="next">Next ›</button></div>
+<p class="hint" id="issue"></p>
+<strong>Estimated side changes</strong><div id="changes"></div>
+</div>
+<div class="playlist">
+<div class="filters">
+<select id="who" aria-label="Player"><option value="">Both players</option>{% for card in cards %}<option value="{{card.pid}}">{{card.name}}</option>{% endfor %}</select>
+<select id="kind" aria-label="Stroke"><option value="">All strokes</option><option value="serve">Serve</option><option value="forehand">Forehand</option><option value="backhand">Backhand</option></select>
+<select id="rally" aria-label="Rally"><option value="">All rallies</option></select><label class="box-toggle"><input type="checkbox" id="low"> Review only</label>
+</div>
+<div class="apart"><small id="number"></small><button id="reset">Clear filters</button></div>
+<div id="queue"></div>
+</div></div>
+<p class="hint">Select a shot to pause at contact. Amber marks scores below {{threshold}}. Scores reflect the stroke rule, not a calibrated probability. Boxes are hidden when tracking is lost.</p>
+<h3>Video scouting notes · selected segment</h3>
+<div class="profiles">{% for card in cards %}<div class="advice"><strong>Against {{card.name}}</strong><ul>{% for note in card.notes %}<li>{{note}}</li>{% endfor %}</ul></div>{% endfor %}</div>
+<p class="hint">These suggestions use estimated shot mix, positions and rally lengths. Video alone does not establish winners or errors.</p>
+</section>
+<script type="application/json" id="source">{{dict(shots=shots,names=[m.p1,m.p2],threshold=threshold,overlay="/files/" ~ m.id ~ "/overlay.json")|tojson}}</script>
+<script src="/static/review.js"></script>
