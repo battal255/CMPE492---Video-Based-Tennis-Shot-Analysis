@@ -27,14 +27,14 @@ MIN_SEC = 20.0      # iki puanin baslangici arasindaki en kisa sure (sn)
 
 def load_detected(path):
     rallies = defaultdict(list)
-    for r in csv.DictReader(open(path)):
+    for r in csv.DictReader(open(path, encoding="utf-8-sig")):
         rallies[int(r["rally"])].append((r["player"], r["type"], float(r["time"])))
     return [rallies[k] for k in sorted(rallies)]
 
 
 def load_reference(path):
     segs = defaultdict(list)
-    for r in csv.DictReader(open(path)):
+    for r in csv.DictReader(open(path, encoding="utf-8-sig")):
         segs[(int(r["point"]), int(r["seg"]))].append((r["player"], r["type"]))
     keys = sorted(segs)
     return keys, [segs[k] for k in keys]
@@ -138,6 +138,10 @@ def main():
     det_path, ref_path = a.shots, a.ref
     D = load_detected(det_path)
     keys, R = load_reference(ref_path)
+    if not D or not keys:
+        raise SystemExit("No shots to align.")
+    if a.first_point is not None and a.first_point > keys[-1][0]:
+        raise SystemExit("First point is outside the chart.")
     if a.first_point is not None:               # aramayi bu puandan sonrasiyla sinirla
         lo = next(i for i, k in enumerate(keys) if k[0] >= a.first_point)
         hi = min(len(keys), lo + 2 * len(D) + 6)
@@ -176,6 +180,7 @@ def main():
              "",
              f"Vurus tespiti : duyarlilik {matched}/{ref_shots} = %{100 * matched / max(1, ref_shots):.1f}"
              f"   kesinlik {matched}/{det_shots} = %{100 * matched / max(1, det_shots):.1f}",
+             f"Detection F1  = %{200 * matched / max(1, ref_shots + det_shots):.1f}",
              f"Oyuncu dogru  : {player_ok}/{matched} = %{100 * player_ok / max(1, matched):.1f}",
              f"Tur dogru     : {type_ok}/{type_n} = %{100 * type_ok / max(1, type_n):.1f}"
              f"   (smas haric)",
@@ -195,7 +200,7 @@ def main():
     text = "\n".join(lines)
     print(text)
     out = os.path.splitext(det_path)[0].replace("_shots", "") + "_eval.txt"
-    with open(out, "w") as fh:
+    with open(out, "w", encoding="utf-8") as fh:
         fh.write(text + "\n")
     print(f"\n-> {out}")
 

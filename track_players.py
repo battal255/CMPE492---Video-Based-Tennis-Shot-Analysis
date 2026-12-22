@@ -240,6 +240,7 @@ def main():
     ap.add_argument("--changeover", type=float, default=20.0,
                     help="iki oyuncunun kortta birlikte gorunmedigi bu kadar sn = degisim molasi")
     ap.add_argument("--swap", choices=["rule", "color"], default="rule")
+    ap.add_argument("--output-dir", default=os.path.join("outputs", "track"))
     a = ap.parse_args()
 
     cap = cv2.VideoCapture(a.video)
@@ -250,7 +251,7 @@ def main():
     W = int(cap.get(cv2.CAP_PROP_FRAME_WIDTH))
     Hh = int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT))
     base = os.path.splitext(os.path.basename(a.video))[0]
-    os.makedirs(os.path.join("outputs", "track"), exist_ok=True)
+    os.makedirs(a.output_dir, exist_ok=True)
 
     # --- kalibrasyon
     calib_path = a.calib or os.path.join("data", f"calib_{base}.json")
@@ -455,7 +456,7 @@ def main():
     p_foot = np.stack([foot[rows, order[:, 0]], foot[rows, order[:, 1]]], 1)
     p_box = np.stack([box[rows, order[:, 0]], box[rows, order[:, 1]]], 1)
 
-    out = os.path.join("outputs", "track", f"{base}_tracks.npz")
+    out = os.path.join(a.output_dir, f"{base}_tracks.npz")
     np.savez_compressed(out, t=t, view=view, near_id=near_id, kp=p_kp, foot=p_foot,
                         box=p_box, names=np.array([a.p1, a.p2]), corners=corners,
                         kp_slot=kp, foot_slot=foot, box_slot=box,
@@ -471,7 +472,7 @@ def main():
     if a.no_preview:
         return
     # --- kontrol videosu
-    prev_path = os.path.join("outputs", "track", f"{base}_track_preview.mp4")
+    prev_path = os.path.join(a.output_dir, f"{base}_track_preview.mp4")
     vw = cv2.VideoWriter(prev_path, cv2.VideoWriter_fourcc(*"mp4v"), a.fps, (W, Hh))
     cap = cv2.VideoCapture(a.video)
     names = [a.p1, a.p2]

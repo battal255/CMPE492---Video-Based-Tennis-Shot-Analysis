@@ -5,8 +5,8 @@ Battal Hazar · Advisor: Prof. Fikret Gürgen
 
 TennisLens analyses an ordinary single-camera tennis broadcast on a CPU-only laptop. It:
 
-1. **Tracks both players** (near and far) without confusing them with umpires, ball kids or spectators.
-2. **Detects every shot** from the racket sound, decides **who hit it** and classifies it as **serve, forehand or backhand**.
+1. **Tracks players** on the near and far sides with court and motion filters to reduce confusion with officials.
+2. **Estimates shot times** from the racket sound, decides **who hit it** and classifies it as **serve, forehand or backhand**.
 3. Rebuilds the **rally structure**.
 4. Combines this with shot-by-shot match data into an **opponent-specific error profile** and **tactical recommendations**.
 5. Shows everything in a local web app (Flask + SQLite).
@@ -23,13 +23,23 @@ TennisLens analyses an ordinary single-camera tennis broadcast on a CPU-only lap
 | Serve recognition | 82.4% | 78.9% |
 | Shot type (S/FH/BH) | 62.1% | 75.4% |
 
-Each number comes from the first 10 minutes of a full professional match. Our predictions are aligned to the chart with a time-consistent dynamic programme (`eval_mcp.py`), so the evaluation cannot quietly shuffle rallies to raise the score. The full report is [docs/Hazar_Battal_FinalReport.pdf](docs/Hazar_Battal_FinalReport.pdf).
+These are the original experiments on 10-minute segments. Hitter, serve and type scores apply to aligned shots. The alignment uses time constraints plus player and stroke agreement and can bias the scores upwards. The reference range is selected by the alignment. F1 is computed from aligned shot counts. These are estimates, not independent timestamp annotations. The full report is [docs/Hazar_Battal_FinalReport.pdf](docs/Hazar_Battal_FinalReport.pdf).
+
+## Review edition
+
+On Windows extract the ZIP, then double-click `Baslat.bat` with 64-bit Python 3.11 or 3.12 installed. The launcher prepares a virtual environment, installs dependencies on first use and opens a local browser. Internet is needed for the initial setup and model download. For manual setup use the instructions below.
+
+* Click any event to seek to its estimated time in the original MP4. Choose a player, stroke or rally, or filter scores below 0.65. These model scores are heuristic. The amber threshold is a review aid, not a probability of error.
+* Overlays use the final identity assignment in `shots_2p.py`. Missing boxes remain absent. The side-change list links to estimated timestamps and labels the new near player. Original media and run-specific artifacts must remain available for playback.
+* Without a chart, the web page and HTML report use the observed non-serve mix (10+ samples), baseline positions (8+ valid samples) and rally length (5+ rallies per player). The rule thresholds are exploratory. No winner or error labels are inferred from video.
+* With a matching chart, the additional full-match error profile is computed from chart data. Its time span can differ from the selected video segment.
+* Run `python -m unittest discover -s tests -v` for local checks. Pose estimation and the stroke classifier are unchanged. Long audio is processed in overlapping FFT batches to limit memory usage.
+* The bundled academic report describes the original release. No match footage, model weights, local database or private test results are distributed.
 
 ## Installation
 
 ```bash
-git clone https://github.com/battal255/CMPE492---Video-Based-Tennis-Shot-Analysis
-cd CMPE492---Video-Based-Tennis-Shot-Analysis
+# From the extracted folder containing app.py
 python -m venv .venv
 .venv\Scripts\activate          # macOS / Linux: source .venv/bin/activate
 pip install -r requirements.txt

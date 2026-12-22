@@ -14,6 +14,8 @@ Kullanim:
   python analyze.py --shots outputs\shots\match_shots.csv --ref data\mcp_reference.csv ^
                     --eval outputs\shots\match_eval.txt
 """
+from insights import profiles
+from html import escape
 import argparse
 import csv
 import os
@@ -63,7 +65,8 @@ def fig_shot_mix(shots, names, out):
 def fig_rally_length(shots, ref, out):
     det = Counter(int(r["rally"]) for r in shots)
     fig, ax = plt.subplots(figsize=(6, 3.2))
-    bins = np.arange(1, 22) - 0.5
+    longest = max(Counter((r["point"], r["seg"]) for r in ref or []).values(), default=0)
+    bins = np.arange(1, max(20, longest, max(det.values(), default=0))+2) - 0.5
     ax.hist(list(det.values()), bins=bins, alpha=0.8, color=C_SV, label="System (video)",
             density=True)
     if ref:
@@ -253,6 +256,7 @@ def fig_accuracy(eval_txt, out):
 # ------------------------------------------------------------------ ana akis
 def main():
     ap = argparse.ArgumentParser()
+    ap.add_argument("--players", nargs=2)
     ap.add_argument("--shots", required=True)
     ap.add_argument("--ref", default=None)
     ap.add_argument("--eval", default=None)
@@ -262,7 +266,8 @@ def main():
     od = os.path.join("outputs", "analysis", base)
     os.makedirs(od, exist_ok=True)
     shots = read_csv(a.shots)
-    names = list(dict.fromkeys(r["player"] for r in shots))
+    names = a.players or list(dict.fromkeys(r["player"] for r in shots))
+    cards = profiles(shots, names)
     ref = read_csv(a.ref) if a.ref else None
 
     fig_shot_mix(shots, names, os.path.join(od, "shot_mix.png"))
@@ -288,6 +293,9 @@ def main():
     for n in names:
         c = Counter(r["type"] for r in shots if r["player"] == n)
         lines.append(f"- {n}: serve {c['serve']}, forehand {c['forehand']}, backhand {c['backhand']}")
+    lines += ["", "## Video scouting notes (analysed segment)"]
+    for card in cards:
+        lines += ["Against " + card["name"]] + ["- " + x for x in card["notes"]]
     if recs:
         lines += ["", "## Tactical recommendations"]
         for me, (opp, out) in recs.items():
@@ -301,12 +309,16 @@ def main():
             "<style>body{font-family:system-ui;max-width:980px;margin:30px auto;color:#1d2b2a}"
             "img{max-width:100%;border:1px solid #e3e8e6;border-radius:8px;margin:8px 0}"
             "li{margin:4px 0}.box{background:#f2f6f4;padding:14px 18px;border-radius:10px}</style>"
-            "</head><body>", f"<h1>Tennis shot analysis: {base}</h1>",
-            "<div class='box'><pre>" + "\n".join(lines[2:2 + 1 + len(names)]) + "</pre></div>"]
+            "</head><body>", f"<h1>Tennis shot analysis: {escape(base)}</h1>",
+            "<div class='box'><pre>" + escape("\n".join(lines[2:2 + 1 + len(names)])) + "</pre></div>"]
+    html.append("<h2>Video scouting notes</h2><p>Segment estimates only. These patterns do not determine errors or winners.</p>")
+    for card in cards:
+        html.append("<h3>Against " + escape(card["name"]) + "</h3><ul>" +
+                    "".join("<li>" + escape(x) + "</li>" for x in card["notes"]) + "</ul>")
     if recs:
-        html.append("<h2>Tactical recommendations</h2>")
+        html.append("<h2>Tactical recommendations from the full MCP chart</h2>")
         for me, (opp, out) in recs.items():
-            html.append(f"<h3>Against {opp}</h3><ul>" + "".join(f"<li>{x}</li>" for x in out)
+            html.append(f"<h3>Against {escape(opp)}</h3><ul>" + "".join(f"<li>{escape(x)}</li>" for x in out)
                         + "</ul>")
     for im in imgs:
         html.append(f"<img src='{im}'>")

@@ -1,0 +1,27 @@
+TennisLens • CMPE 492 • Windows
+
+1. ZIP dosyasına sağ tıklayıp Tümünü ayıkla seçeneğini kullan.
+2. Bilgisayarında 64 bit Python 3.11 veya 3.12 kurulu olsun.
+3. Baslat.bat dosyasına çift tıkla. İlk kurulumda paketler, ilk analizde
+   YOLO ağırlıkları indirilir. İnternet bağlantısı gerekir. Terminali açık bırak.
+4. New analysis ekranında sesli bir H.264 MP4 seç. Başlangıçta kameraya
+   yakın ve uzak oyuncunun adlarını ve baskın ellerini gir. Başlama zamanı
+   ve süre dakika cinsindedir. İlk denemede 0.5 dakika seçebilirsin.
+5. Referanssız analiz için Match chart alanını boş bırak. Kalibrasyonda
+   geniş bir plan seç. Dış kort köşelerine uzak sol, uzak sağ, yakın sağ,
+   yakın sol sırasıyla tıkla. Start analysis düğmesine bas.
+6. Analiz tamamlanınca bir vuruşa tıkla. Review only, 0,65 altındaki
+   sınıflandırma skorlarını gösterir. Bu skor bir doğruluk yüzdesi değildir.
+   Taraf değişim düğmeleri, yeni yakın oyuncuyu ve geçiş anını gösterir.
+7. Video scouting notes bölümündeki öneriler gözlenen dağılımlardan gelir.
+   Sayı ve hata profili için eşleşen bir MCP kaydı gerekir. Video sonucu
+   otomatik belirlenmez. Aynı maçın farklı kesitleri ayrı analizlerdir.
+8. CSV ve raporu maç ekranından açabilirsin. Yeniden izlemek için data/raw
+   ve outputs klasörlerini koru. Kişisel videoları teslim paketine ekleme.
+
+Çalıştırma sorunu olursa terminaldeki hata metnini kontrol et. Alternatif
+olarak bu klasörde bir terminal açıp aşağıdaki komutları sırayla çalıştır.
+
+py -3 -m venv .venv
+.venv\Scripts\python.exe -m pip install -r requirements.txt
+.venv\Scripts\python.exe launch.py

@@ -21,6 +21,7 @@ Ciktilar (outputs\shots\):
   <video>_shots.mp4    -> (--video ile) iskelet + anlik vurus etiketi
 """
 import argparse
+import json
 import csv
 import os
 import subprocess
@@ -44,7 +45,7 @@ TYPES = ["serve", "forehand", "backhand"]
 # ---------------------------------------------------------------- ses
 def load_audio(path, t0, dur):
     import imageio_ffmpeg
-    wav = os.path.splitext(path)[0] + f"_{int(t0)}_{int(dur)}.wav"
+    wav = os.path.splitext(path)[0] + f"_{round(1000*t0)}_{round(1000*dur)}_{os.stat(path).st_mtime_ns}.wav"
     if not os.path.exists(wav):
         cmd = [imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-ss", f"{t0:.3f}",
                "-t", f"{dur:.3f}", "-i", path, "-vn", "-ac", "1", "-ar", str(SR), wav]
@@ -59,11 +60,15 @@ def onsets(x):
     n = 1 + (len(x) - WIN) // HOP
     if n <= 0:
         return []
-    idx = np.arange(WIN)[None, :] + HOP * np.arange(n)[:, None]
-    spec = np.abs(np.fft.rfft(x[idx] * np.hanning(WIN), axis=1))[:, 32:193]
-    spec = np.log1p(100 * spec)
-    flux = np.maximum(0, np.diff(spec, axis=0)).sum(1)
-    flux = np.r_[0, flux]
+    # Keep one frame of overlap so the flux is identical at chunk boundaries.
+    flux = np.zeros(n)
+    win = np.hanning(WIN)
+    for start in range(1, n, 2048):
+        end = min(n, start + 2048)
+        idx = np.arange(WIN)[None, :] + HOP * np.arange(start-1, end)[:, None]
+        spec = np.abs(np.fft.rfft(x[idx] * win, axis=1))[:, 32:193]
+        spec = np.log1p(100 * spec)
+        flux[start:end] = np.maximum(0, np.diff(spec, axis=0)).sum(1)
     out = []
     for i in range(15, len(flux) - 15):
         v = flux[i]
@@ -173,6 +178,7 @@ def main():
     ap.add_argument("--changeover", type=float, default=None,
                     help="kimlikleri yeniden hesapla: iki oyuncunun birlikte gorunmedigi "
                          "bu kadar sn = taraf degisimi (or. 20)")
+    ap.add_argument("--output-dir", default=os.path.join("outputs", "shots"))
     a = ap.parse_args()
 
     d = np.load(a.tracks, allow_pickle=True)
@@ -310,7 +316,7 @@ def main():
                          "lat": round(float(np.nan_to_num(lat)), 3)})
 
     # ---- ogrenilmis tur modeli (varsa): servis disindaki vuruslarin FH/BH karari
-    os.makedirs(os.path.join("outputs", "shots"), exist_ok=True)
+    os.makedirs(a.output_dir, exist_ok=True)
     if a.type_model:
         import pickle
         from type_features import shot_features
@@ -323,12 +329,12 @@ def main():
             r["type"] = ["forehand", "backhand"][int(np.argmax(p))]
             r["conf"] = round(float(p.max()), 2)
         print(f"Ogrenilmis tur modeli kullanildi: {a.type_model}")
-    np.savez_compressed(os.path.join("outputs", "shots", f"{base}_pose.npz"),
+    np.savez_compressed(os.path.join(a.output_dir, f"{base}_pose.npz"),
                         t=t, kp=kp, near_id=near_id, hand=np.array(hand), names=np.array(names))
 
     # ---- ciktilar
-    csv_path = os.path.join("outputs", "shots", f"{base}_shots.csv")
-    with open(csv_path, "w", newline="") as fh:
+    csv_path = os.path.join(a.output_dir, f"{base}_shots.csv")
+    with open(csv_path, "w", newline="", encoding="utf-8") as fh:
         wr = csv.DictWriter(fh, fieldnames=list(rows[0].keys()))
         wr.writeheader()
         wr.writerows(rows)
@@ -347,14 +353,27 @@ def main():
                      + (f"  |  FH/BH %{100 * c['forehand'] / fb:.0f}/%{100 * c['backhand'] / fb:.0f}"
                         if fb else ""))
     summary = "\n".join(lines)
-    with open(os.path.join("outputs", "shots", f"{base}_summary.txt"), "w") as fh:
+    with open(os.path.join(a.output_dir, f"{base}_summary.txt"), "w", encoding="utf-8") as fh:
         fh.write(summary + "\n")
     print("\n" + summary + f"\n\nCSV -> {csv_path}")
+
+    # Reuse the player order selected by confirm_changeovers, not the initial tracking order.
+    boxes = d["box"] if box_override is None else box_override
+    overlay = {
+        "fps": fps,
+        "changes": [[round(float(t[i]), 3), int(near_id[i])]
+                    for i in range(1, len(t)) if near_id[i] != near_id[i-1]],
+        "frames": [[round(float(sec), 3)] +
+                   [[int(round(float(v))) for v in box] if view[i] and np.isfinite(box).all() else None
+                    for box in boxes[i]] for i, sec in enumerate(t)]
+    }
+    with open(os.path.join(a.output_dir, base + "_overlay.json"), "w", encoding="utf-8") as fh:
+        json.dump(overlay, fh, separators=(",", ":"), allow_nan=False)
 
     if not a.video:
         return
     # ---- etiketli video (takip kareleri uzerine)
-    out = os.path.join("outputs", "shots", f"{base}_shots.mp4")
+    out = os.path.join(a.output_dir, f"{base}_shots.mp4")
     cap = cv2.VideoCapture(str(d["video"]))
     vfps = cap.get(cv2.CAP_PROP_FPS) or 30.0
     W, H = int(cap.get(3)), int(cap.get(4))
