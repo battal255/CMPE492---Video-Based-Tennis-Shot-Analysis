@@ -1,3 +1,18 @@
+Önceki TennisLens Review kullanıcıları
+
+1. Devam eden analiz bitsin. Terminalde Ctrl+C ile eski sunucuyu durdur.
+2. Bu ZIP dosyasını YENİ bir yere çıkart. Guncelle.bat dosyasını aç.
+3. Açılan pencerede önceki analizlerinin bulunduğu ESKİ TennisLens klasörünü
+   seç. İçinde Baslat.bat, data ve outputs olmalı. Dört kod dosyası güncellenir.
+   Mevcut sürümleri backups klasörüne yedeklenir. Video ve veritabanı korunur.
+4. ESKİ klasördeki Baslat.bat ile tekrar başlat. Sayfayı Ctrl+F5 ile yenile.
+   Eski maçı açıp Filter false hits düğmesine bas. Orijinal sonuç korunur.
+   Yeni sonuç listede Filtered ekiyle görünür. Excluded contacts bölümünde
+   elenen zamanları tıklayıp inceleyebilirsin. Bir vuruşun elenmesi o anda
+   gerçekte topa vurulmadığını kanıtlamaz.
+5. Düğme yalnızca orijinal analiz dosyaları mevcutsa görünür. Yeni kurulumda
+   Baslat.bat ile normal analizden sonra aynı düğmeyi kullan.
+
 TennisLens • CMPE 492 • Windows
 
 1. ZIP dosyasına sağ tıklayıp Tümünü ayıkla seçeneğini kullan.

@@ -96,3 +96,9 @@ python mcp_charting.py 20260901-W-US_Open-R128-Coco_Gauff-Zeynep_Sonmez charting
 - Match data: [Match Charting Project](https://github.com/JeffSackmann/tennis_MatchChartingProject), Jeff Sackmann and contributors, CC BY-NC-SA 4.0. The derived tables in `data/` are shared under the same licence.
 - Broadcast videos were used only locally for non-commercial research and are **not** part of this repository. Analyse only videos you recorded yourself or have the right to use.
 - Pose estimation: Ultralytics YOLOv8 (AGPL-3.0).
+
+## Optional motion filter
+
+After an analysis, select **Filter false hits** on the original result page. A separate record is created using the original pose and track files. The model and raw results remain unchanged. Equivalent command-line baseline predictions are unaffected. The filtered record includes a CSV audit, excluded timestamps and updated summaries. This filter cannot recover missed contacts, revise a player assignment or detect a true winner. It can discard valid strokes, especially on distant players with poor wrist visibility. It uses no match chart when selecting contacts.
+
+The filter checks each assigned player's wrists relative to torso height, both players' court displacement, body box changes and overhead motion. A baseline position alone is insufficient to accept a serve. Zeroed joints are ignored. Confidence is not an event probability. Thresholds are exploratory, tested on short development examples. The academic report and prior benchmarks concern the baseline only.

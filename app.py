@@ -68,7 +68,7 @@ def update(mid, **kw):
 
 
 # ------------------------------------------------------------------ arka plan isi
-def run_pipeline(mid):
+def run_pipeline(mid, source=None):
     m = get(mid)
     md = os.path.join(MATCH_DIR, str(mid))
     os.makedirs(md, exist_ok=True)
@@ -88,16 +88,32 @@ def run_pipeline(mid):
 
     try:
         update(mid, status="running")
-        step("1/4 Tracking players", [
-            "track_players.py", m["video"], "--start", str(m["start"]), "--dur", str(m["dur"]),
-            "--p1", m["p1"], "--p2", m["p2"], "--calib", os.path.join(md, "calib.json"),
-            "--calib-time", str(m["calib_time"]), "--no-preview", "--output-dir", job])
-        step("2/4 Detecting shots", [
-            "shots_2p.py", os.path.join(job, f"{base}_tracks.npz"), m["video"],
-            "--hand1", m["hand1"], "--hand2", m["hand2"], "--changeover", "20", "--output-dir", job])
-        shots = os.path.join(md, f"m{mid}_shots.csv")
-        shutil.copy(os.path.join(job, f"{base}_shots.csv"), shots)
-        shutil.copy(os.path.join(job, f"{base}_overlay.json"), os.path.join(md, "overlay.json"))
+        if source is None:
+            step("1/4 Tracking players", [
+                "track_players.py", m["video"], "--start", str(m["start"]), "--dur", str(m["dur"]),
+                "--p1", m["p1"], "--p2", m["p2"], "--calib", os.path.join(md, "calib.json"),
+                "--calib-time", str(m["calib_time"]), "--no-preview", "--output-dir", job])
+            step("2/4 Detecting shots", [
+                "shots_2p.py", os.path.join(job, f"{base}_tracks.npz"), m["video"],
+                "--hand1", m["hand1"], "--hand2", m["hand2"], "--changeover", "20", "--output-dir", job])
+            shots = os.path.join(md, f"m{mid}_shots.csv")
+            shutil.copy(os.path.join(job, f"{base}_shots.csv"), shots)
+            shutil.copy(os.path.join(job, f"{base}_overlay.json"), os.path.join(md, "overlay.json"))
+        else:
+            from contact_filter import apply_filter
+            update(mid, step="Checking contact motion")
+            old = Path(MATCH_DIR) / str(source)
+            shots = os.path.join(md, f"m{mid}_shots.csv")
+            kept, total = apply_filter(old/f"m{source}_shots.csv",
+                                       old/"work"/f"{base}_pose.npz",
+                                       old/"work"/f"{base}_tracks.npz",
+                                       shots, Path(md)/"audit.csv")
+            shutil.copy(old/"overlay.json", Path(md)/"overlay.json")
+            log.write(f"Retained {kept} of {total} contacts.\n")
+            if not kept:
+                update(mid,status="done",step="No supported contacts",n_shots=0,n_rallies=0,
+                       summary="All candidates excluded. Review the original events and audit file.")
+                return
         ev = None
         if m["ref"]:
             step("3/4 Evaluating vs. match chart", [
@@ -157,8 +173,8 @@ def index():
     return page("""<div class="card"><h2>Matches</h2>
 <table><tr><th>#</th><th>Match</th><th>Players</th><th>Segment</th><th>Rallies</th><th>Shots</th><th>Status</th></tr>
 {% for m in rows %}<tr><td>{{m.id}}</td><td><a href="/match/{{m.id}}">{{m.title}}</a></td>
-<td>{{m.p1}} vs {{m.p2}}</td><td>{{m.start|clock}} – {{(m.start+m.dur)|clock}}</td><td>{{m.n_rallies or '-'}}</td>
-<td>{{m.n_shots or '-'}}</td><td><span class="pill {{'err' if m.status=='error'}}">{{m.status}}</span></td></tr>
+<td>{{m.p1}} vs {{m.p2}}</td><td>{{m.start|clock}} – {{(m.start+m.dur)|clock}}</td><td>{{m.n_rallies if m.n_rallies is not none else '-'}}</td>
+<td>{{m.n_shots if m.n_shots is not none else '-'}}</td><td><span class="pill {{'err' if m.status=='error'}}">{{m.status}}</span></td></tr>
 {% else %}<tr><td colspan=7>No matches yet. <a href="/new">Start a new analysis</a>.</td></tr>{% endfor %}
 </table></div>""", rows=rows)
 
@@ -342,6 +358,32 @@ def media(mid):
     return send_file(media_path(get(mid)["video"]), mimetype="video/mp4", conditional=True)
 
 
+def can_filter(m):
+    root = Path(MATCH_DIR)/str(m["id"])
+    base = Path(m["video"]).stem
+    return m["status"]=="done" and all(f.is_file() for f in [
+        root/"overlay.json", root/f"m{m['id']}_shots.csv",
+        root/"work"/(base+"_pose.npz"),root/"work"/(base+"_tracks.npz")])
+
+
+@app.post("/filter/<int:mid>")
+def refilter(mid):
+    original=get(mid)
+    if not can_filter(original):
+        return "The original analysis and saved poses are required.",400
+    with db() as con:
+        cur=con.execute("""INSERT INTO matches
+            (title,video,p1,p2,hand1,hand2,start,dur,ref,first_point,calib_time,status,step,created)
+            SELECT title || ' · Filtered',video,p1,p2,hand1,hand2,start,dur,ref,first_point,calib_time,
+            'queued','Checking motion',? FROM matches WHERE id=?""",(time.strftime("%Y-%m-%d %H:%M"),mid))
+        new_id=cur.lastrowid
+    root=Path(MATCH_DIR)/str(new_id)
+    root.mkdir(parents=True,exist_ok=True)
+    (root/"source.txt").write_text(str(mid),encoding="ascii")
+    threading.Thread(target=run_pipeline,args=(new_id,mid),daemon=True).start()
+    return redirect(f"/match/{new_id}")
+
+
 @app.route("/match/<int:mid>")
 def match(mid):
     m = get(mid)
@@ -361,11 +403,30 @@ def match(mid):
         with path.open(encoding="utf-8-sig") as fh:
             shots = list(csv.DictReader(fh))
         cards = profiles(shots, [m["p1"],m["p2"]])
+    root=path.parent
+    parent=int((root/"source.txt").read_text(encoding="ascii")) if (root/"source.txt").exists() else None
+    audit=[]
+    if m["status"]=="done" and (root/"audit.csv").exists():
+        with (root/"audit.csv").open(encoding="utf-8") as fh:
+            audit=list(csv.DictReader(fh))
     return page("""{% if m.status in ['running','queued'] %}<meta http-equiv="refresh" content="5">{% endif %}
 <div class="card"><h2>{{m.title}}</h2><p>{{m.p1}} vs {{m.p2}} &middot; {{m.start|clock}} – {{(m.start+m.dur)|clock}} &middot;
 <span class="pill {{'err' if m.status=='error'}}">{{m.status}}</span> {{m.step}}</p>
+{% if eligible %}
+<form method="post" action="/filter/{{m.id}}" onsubmit="this.querySelector('button').disabled=true" class="filter-panel">
+<button type="submit" >Filter false hits</button>
+<p>Check the assigned player's motion using saved poses. Creates a separate result and keeps this original. Some real contacts may also be removed.</p>
+</form>
+{% endif %}
+{% if parent %}<p><a href="/match/{{parent}}">← Original analysis</a></p>{% endif %}
+{% if audit %}<div class="filter-panel"><b>{{audit|length}} candidates → {{shots|length}} kept · {{(audit|length)-(shots|length)}} excluded</b>
+<a href="/files/{{m.id}}/audit.csv">Download filter decisions</a>
+<details><summary>Excluded contacts</summary>
+<table><tr><th>Time</th><th>Player</th><th>Original</th><th>Reason</th></tr>
+{% for e in audit if e.result=='excluded' %}<tr><td>{% if shots %}<button type="button" data-seek="{{e.time}}">{{e.time}} s</button>{% else %}{{e.time}} s{% endif %}</td><td>{{e.player}}</td><td>{{e.original}}</td><td>{{e.reason}}</td></tr>{% endfor %}</table>
+</details></div>{% endif %}
 {% if tail %}<pre>{{tail}}</pre>{% endif %}
-{% if m.status=='error' %}<p><a class="btn" href="/calibrate/{{m.id}}">Calibrate again &amp; retry</a></p>{% endif %}
+{% if m.status=='error' and not parent %}<p><a class="btn" href="/calibrate/{{m.id}}">Calibrate again &amp; retry</a></p>{% endif %}
 {% if shots %}{% include 'review.html' %}{% endif %}
 {% if ev %}<h3>Chart alignment · estimated metrics</h3><p>F1 combines detection precision and recall. Hitter and type scores use matched shots only. Alignment uses player and type agreement, so these scores can be optimistic.</p><div class="metrics">
 {% for k,v in ev.items() %}<div>{{k}}<b>{{v}}%</b></div>{% endfor %}</div>{% endif %}
@@ -373,9 +434,9 @@ def match(mid):
 {% if recs %}<h3>Opponent advice · full MCP chart</h3><pre>{{recs}}</pre>{% endif %}
 {% if m.status=='done' %}<p><a class="btn" href="/files/{{m.id}}/m{{m.id}}_shots.csv">Download shots CSV</a>
 {% if ev %}<a class="btn" href="/files/{{m.id}}/m{{m.id}}_eval.txt">Alignment details</a>{% endif %}
-<a class="btn" href="/report/{{m.id}}" target="_blank">Open full report</a></p>{% endif %}</div>
+{% if shots %}<a class="btn" href="/report/{{m.id}}" target="_blank">Open full report</a>{% endif %}</p>{% endif %}</div>
 {% for i in imgs %}<div class="card"><img src="/img/{{m.id}}/{{i}}"></div>{% endfor %}""",
-                m=m, ev=parse_eval(m["eval"]), recs=recs, imgs=imgs, tail=tail, shots=shots, cards=cards, threshold=REVIEW_THRESHOLD)
+                eligible=can_filter(m), parent=parent, audit=audit, m=m, ev=parse_eval(m["eval"]), recs=recs, imgs=imgs, tail=tail, shots=shots, cards=cards, threshold=REVIEW_THRESHOLD)
 
 
 @app.route("/img/<int:mid>/<name>")
@@ -395,7 +456,7 @@ def report(mid):
 
 @app.route("/files/<int:mid>/<name>")
 def files(mid, name):
-    if name not in ("overlay.json", f"m{mid}_shots.csv", f"m{mid}_eval.txt"):
+    if name not in ("overlay.json", "audit.csv", f"m{mid}_shots.csv", f"m{mid}_eval.txt"):
         abort(404)
     p = os.path.join(MATCH_DIR, str(mid), os.path.basename(name))
     return send_file(p, as_attachment=True) if os.path.exists(p) else abort(404)
